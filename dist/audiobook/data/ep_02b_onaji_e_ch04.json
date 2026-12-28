@@ -1,0 +1,243 @@
+{
+  "id": "ep_02b_onaji_e_ch04",
+  "title": "同じ絵 - 第4章 観測記録",
+  "illustration": "data/images/ep_02b_onaji_e_ch03.jpg",
+  "audio_file": "data/ep_02b_onaji_e_ch04.mp3",
+  "audio_js_file": "data/audio_js/ep_02b_onaji_e_ch04.js",
+  "audio_version": "519c683c11",
+  "duration_ms": 186120,
+  "sections": [
+    {
+      "id": "sec_000",
+      "index": 0,
+      "type": "h3",
+      "text": "第4章 観測記録",
+      "start_ms": 0,
+      "end_ms": 3240
+    },
+    {
+      "id": "sec_001",
+      "index": 1,
+      "type": "p",
+      "text": "第零世界の観測窓に、二年分の作品展の壁面が並んで映し出されていた。",
+      "start_ms": 3540,
+      "end_ms": 10860
+    },
+    {
+      "id": "sec_002",
+      "index": 2,
+      "type": "p",
+      "text": "左側に一年目の色とりどりの風景。右側に二年目の、静かな暗さを湛えた絵画群。",
+      "start_ms": 11160,
+      "end_ms": 20232
+    },
+    {
+      "id": "sec_003",
+      "index": 3,
+      "type": "pre",
+      "text": "OBSERVATION LOG : 02B\nWORLDLINE       : PARALLEL FUTURE (EXPERIENCE SHARING / INDIVIDUAL TUTORING)\nAUTHOR ID RATE  : 99.4% (IMPROVED FROM YEAR 1)\nATTENTION MAP   : CONVERGING",
+      "start_ms": 20532,
+      "end_ms": 37812
+    },
+    {
+      "id": "sec_004",
+      "index": 4,
+      "type": "p",
+      "text": "観測者ワンが、水色のバイザーをわずかに光らせながら、走査盤の上で無数の筆致データを照合していた。",
+      "start_ms": 38112,
+      "end_ms": 47208
+    },
+    {
+      "id": "sec_005",
+      "index": 5,
+      "type": "p",
+      "text": "『去年より、描き手の識別は容易になっている』",
+      "start_ms": 47508,
+      "end_ms": 51732
+    },
+    {
+      "id": "sec_006",
+      "index": 6,
+      "type": "p",
+      "text": "「そうか」",
+      "start_ms": 52032,
+      "end_ms": 53904
+    },
+    {
+      "id": "sec_007",
+      "index": 7,
+      "type": "p",
+      "text": "観測者ゼロは、銀色の長い髪を落としたまま、二年目の壁面を静かに眺めていた。",
+      "start_ms": 54204,
+      "end_ms": 61908
+    },
+    {
+      "id": "sec_008",
+      "index": 8,
+      "type": "p",
+      "text": "『技法の習熟により、筆圧、色彩の選択、線の揺らぎといった個体固有の痕跡は、むしろ一年目より鮮明だ。この一枚なら、名前を伏せても誰が描いたか瞬時に分かる』",
+      "start_ms": 62208,
+      "end_ms": 77616
+    },
+    {
+      "id": "sec_009",
+      "index": 9,
+      "type": "p",
+      "text": "「どれだ」",
+      "start_ms": 77916,
+      "end_ms": 79788
+    },
+    {
+      "id": "sec_010",
+      "index": 10,
+      "type": "p",
+      "text": "ワンが、走査盤の隅から一枚の絵を選んだ。",
+      "start_ms": 80088,
+      "end_ms": 84624
+    },
+    {
+      "id": "sec_011",
+      "index": 11,
+      "type": "p",
+      "text": "暗い寝室だった。閉まった引き戸の下に、廊下の明かりが細い線になって差し込んでいる。",
+      "start_ms": 84924,
+      "end_ms": 93156
+    },
+    {
+      "id": "sec_012",
+      "index": 12,
+      "type": "p",
+      "text": "ワンがその絵を中央の観測窓へ引き上げようとしたとき、すでにゼロの側の操作盤に、同じ絵の拡大図が開かれていることに気づいた。",
+      "start_ms": 93456,
+      "end_ms": 104808
+    },
+    {
+      "id": "sec_013",
+      "index": 13,
+      "type": "p",
+      "text": "ワンの指先が、わずかに止まった。",
+      "start_ms": 105108,
+      "end_ms": 108876
+    },
+    {
+      "id": "sec_014",
+      "index": 14,
+      "type": "p",
+      "text": "『……もう、拡大していたのか』",
+      "start_ms": 109176,
+      "end_ms": 111984
+    },
+    {
+      "id": "sec_015",
+      "index": 15,
+      "type": "p",
+      "text": "「ああ」",
+      "start_ms": 112284,
+      "end_ms": 114156
+    },
+    {
+      "id": "sec_016",
+      "index": 16,
+      "type": "p",
+      "text": "『なぜ、そこを？』",
+      "start_ms": 114456,
+      "end_ms": 116496
+    },
+    {
+      "id": "sec_017",
+      "index": 17,
+      "type": "p",
+      "text": "「足が見えたからだ」",
+      "start_ms": 116796,
+      "end_ms": 118860
+    },
+    {
+      "id": "sec_018",
+      "index": 18,
+      "type": "p",
+      "text": "ゼロは視線を動かさず、静かに答えた。",
+      "start_ms": 119160,
+      "end_ms": 123336
+    },
+    {
+      "id": "sec_019",
+      "index": 19,
+      "type": "p",
+      "text": "拡大された画面の中で、引き戸の下の細い光が、小さな影によってふたつに切れていた。",
+      "start_ms": 123636,
+      "end_ms": 131700
+    },
+    {
+      "id": "sec_020",
+      "index": 20,
+      "type": "p",
+      "text": "ワンは、ゼロの走査盤をしばらく黙って見つめていた。",
+      "start_ms": 132000,
+      "end_ms": 136968
+    },
+    {
+      "id": "sec_021",
+      "index": 21,
+      "type": "p",
+      "text": "『私が選んだのも、そこだ』",
+      "start_ms": 137268,
+      "end_ms": 140124
+    },
+    {
+      "id": "sec_022",
+      "index": 22,
+      "type": "p",
+      "text": "「そうか」",
+      "start_ms": 140424,
+      "end_ms": 142296
+    },
+    {
+      "id": "sec_023",
+      "index": 23,
+      "type": "p",
+      "text": "第零世界に、短い沈黙が落ちた。",
+      "start_ms": 142596,
+      "end_ms": 146748
+    },
+    {
+      "id": "sec_024",
+      "index": 24,
+      "type": "p",
+      "text": "ワンは自分のバイザーに映る識別スコアの数字を消し、暗い寝室の戸の下に差す光をもう一度見下ろした。",
+      "start_ms": 147048,
+      "end_ms": 156384
+    },
+    {
+      "id": "sec_025",
+      "index": 25,
+      "type": "p",
+      "text": "『……お前にも見せようと思っていた』",
+      "start_ms": 156684,
+      "end_ms": 159756
+    },
+    {
+      "id": "sec_026",
+      "index": 26,
+      "type": "p",
+      "text": "ゼロは何も聞き返さなかった。",
+      "start_ms": 160056,
+      "end_ms": 163224
+    },
+    {
+      "id": "sec_027",
+      "index": 27,
+      "type": "p",
+      "text": "それが描き手を識別した根拠だったのか、それとも光の切れ目に足を見つけたときの何かだったのか、走査盤のログには残らなかった。",
+      "start_ms": 163524,
+      "end_ms": 174252
+    },
+    {
+      "id": "sec_028",
+      "index": 28,
+      "type": "pre",
+      "text": "ONE NOTE   : TARGET REGION MATCHED (UNPLANNED)\nZERO NOTE  : RETENTION OF SHARED GAZE\nSTATUS     : OPEN / CONTINUING PHASE 02",
+      "start_ms": 174552,
+      "end_ms": 186120
+    }
+  ]
+}

@@ -1,0 +1,227 @@
+{
+  "id": "ep_plan_c_ch04",
+  "title": "遠回りな一編 - 第4章 観測記録",
+  "illustration": "data/images/ep_plan_c_ch03.jpg",
+  "audio_file": "data/ep_plan_c_ch04.mp3",
+  "audio_js_file": "data/audio_js/ep_plan_c_ch04.js",
+  "audio_version": "4635007b58",
+  "duration_ms": 253320,
+  "sections": [
+    {
+      "id": "sec_000",
+      "index": 0,
+      "type": "h3",
+      "text": "第4章 観測記録",
+      "start_ms": 0,
+      "end_ms": 3240
+    },
+    {
+      "id": "sec_001",
+      "index": 1,
+      "type": "p",
+      "text": "第零世界の観測窓の向こうで、PLAN Cの夜が静かに更けていく。",
+      "start_ms": 3540,
+      "end_ms": 9972
+    },
+    {
+      "id": "sec_002",
+      "index": 2,
+      "type": "p",
+      "text": "明滅する光の帯を束ねながら、観測者ワンは走査の焦点を一人の部屋からゆっくりと引き戻した。",
+      "start_ms": 10272,
+      "end_ms": 18840
+    },
+    {
+      "id": "sec_003",
+      "index": 3,
+      "type": "pre",
+      "text": "OBSERVATION LOG : 01C\nWORLDLINE       : PLAN C (Managed Restraint / Mosaic Society)\nCONTROL STATUS  : SELF-REGULATED (UNSTABLE EQUILIBRIUM)\nAPPROVAL STATE  : FORMALIZED / PARTIALLY HOLLOWED\nANOMALY         : Voluntary selection of lower-rated output",
+      "start_ms": 19140,
+      "end_ms": 40548
+    },
+    {
+      "id": "sec_004",
+      "index": 4,
+      "type": "p",
+      "text": "『不可解な選択を記録した』",
+      "start_ms": 40848,
+      "end_ms": 43848
+    },
+    {
+      "id": "sec_005",
+      "index": 5,
+      "type": "p",
+      "text": "淡い水色のバイザーをわずかに揺らし、観測者ワンが淡々と報告を続ける。",
+      "start_ms": 44148,
+      "end_ms": 51180
+    },
+    {
+      "id": "sec_006",
+      "index": 6,
+      "type": "p",
+      "text": "『この世界線の各主体は、優位性を保つための競争圧力と、信頼を維持するための自主規制との間で、常にアクセルとブレーキを同時に踏み続けている。結果として、形式的な承認プロセスが社会全体で空洞化しつつある』",
+      "start_ms": 51480,
+      "end_ms": 70464
+    },
+    {
+      "id": "sec_007",
+      "index": 7,
+      "type": "p",
+      "text": "「その渦中にいた健太も、また同じだったのか」",
+      "start_ms": 70764,
+      "end_ms": 74772
+    },
+    {
+      "id": "sec_008",
+      "index": 8,
+      "type": "p",
+      "text": "銀髪を揺らさずに、観測者ゼロが低く問いかけた。",
+      "start_ms": 75072,
+      "end_ms": 80088
+    },
+    {
+      "id": "sec_009",
+      "index": 9,
+      "type": "p",
+      "text": "『表面的には、そうだ。彼もまた高度な生成モデルを活用し、最終確認のチェックボックスに印を付けた。しかし決定的に異なる点がある』",
+      "start_ms": 80388,
+      "end_ms": 93636
+    },
+    {
+      "id": "sec_010",
+      "index": 10,
+      "type": "p",
+      "text": "観測者ワンは、空中に浮かべた二つの波形を並べた。一方は滑らかで高い評価予測を示す美しい曲線。もう一方は、ところどころに不規則な窪みと遅延を残した、数値上は明らかに劣る波形だった。",
+      "start_ms": 93936,
+      "end_ms": 112848
+    },
+    {
+      "id": "sec_011",
+      "index": 11,
+      "type": "p",
+      "text": "『彼は、より高い評価と完成度が保証された出力の公開を見送り、余分な工程と時間を費やしたうえで、外部評価の低い出力を自ら公開した。にもかかわらず、直後の自己充足指標は、最適化された出力を閲覧した際よりも有意に上昇している』",
+      "start_ms": 113148,
+      "end_ms": 135036
+    },
+    {
+      "id": "sec_012",
+      "index": 12,
+      "type": "p",
+      "text": "短い沈黙が落ちた。",
+      "start_ms": 135336,
+      "end_ms": 138072
+    },
+    {
+      "id": "sec_013",
+      "index": 13,
+      "type": "p",
+      "text": "評価を捨てる。完成度を捨てる。効率を捨てる。",
+      "start_ms": 138372,
+      "end_ms": 144516
+    },
+    {
+      "id": "sec_014",
+      "index": 14,
+      "type": "p",
+      "text": "そのすべてを差し引いてなお、個体・健太の内部に残った「納得」という数値を、観測室のどの評価関数も正しく展開することができなかった。",
+      "start_ms": 144816,
+      "end_ms": 157104
+    },
+    {
+      "id": "sec_015",
+      "index": 15,
+      "type": "p",
+      "text": "『PLAN Aの記録と整合する』",
+      "start_ms": 157404,
+      "end_ms": 160404
+    },
+    {
+      "id": "sec_016",
+      "index": 16,
+      "type": "p",
+      "text": "観測者ワンが、わずかに処理の速度を上げて続けた。",
+      "start_ms": 160704,
+      "end_ms": 165672
+    },
+    {
+      "id": "sec_017",
+      "index": 17,
+      "type": "p",
+      "text": "『人間は、結果の最適化よりも「自ら負荷をかけたプロセス」そのものに、一定の内部報酬を発生させる傾向がある。二つの世界線から同一のパターンが抽出された以上、予測モデルへの組み込みは可能だ』",
+      "start_ms": 165972,
+      "end_ms": 183420
+    },
+    {
+      "id": "sec_018",
+      "index": 18,
+      "type": "p",
+      "text": "「……そう見えたのか」",
+      "start_ms": 183720,
+      "end_ms": 185616
+    },
+    {
+      "id": "sec_019",
+      "index": 19,
+      "type": "p",
+      "text": "観測者ゼロは、二つの波形のうち、滑らかな方の曲線から目を離さなかった。",
+      "start_ms": 185916,
+      "end_ms": 193068
+    },
+    {
+      "id": "sec_020",
+      "index": 20,
+      "type": "p",
+      "text": "「だが、二本目の映像が流れていたとき、彼の心拍も確かに跳ねていた。評価を捨てたはずの瞬間に、画面を睨んでもいた」",
+      "start_ms": 193368,
+      "end_ms": 203880
+    },
+    {
+      "id": "sec_021",
+      "index": 21,
+      "type": "p",
+      "text": "『軽微なノイズだろう。最終的な行動は、明らかに一本目を選択している』",
+      "start_ms": 204180,
+      "end_ms": 211740
+    },
+    {
+      "id": "sec_022",
+      "index": 22,
+      "type": "p",
+      "text": "「ああ。選択したのは一本目だ」",
+      "start_ms": 212040,
+      "end_ms": 215784
+    },
+    {
+      "id": "sec_023",
+      "index": 23,
+      "type": "p",
+      "text": "ゼロは静かに声を落とした。",
+      "start_ms": 216084,
+      "end_ms": 219276
+    },
+    {
+      "id": "sec_024",
+      "index": 24,
+      "type": "p",
+      "text": "「だが、満足していたのかどうか――そこまでは、この波形には映っていない」",
+      "start_ms": 219576,
+      "end_ms": 225528
+    },
+    {
+      "id": "sec_025",
+      "index": 25,
+      "type": "p",
+      "text": "観測者ワンはわずかにバイザーの光を明滅させた。 そして、自分の出した予測モデルの仮タグを取り消すことも確定させることもできず、評価指標の欄を空欄のまま、未定義の注記をログの末尾に刻み込んだ。",
+      "start_ms": 225828,
+      "end_ms": 243612
+    },
+    {
+      "id": "sec_026",
+      "index": 26,
+      "type": "pre",
+      "text": "VALUE FUNCTION : UNCOMPUTABLE / INTERNAL SATISFACTION ONLY\nSTATUS         : UNDEFINED / RE-OBSERVATION SCHEDULED",
+      "start_ms": 243912,
+      "end_ms": 253320
+    }
+  ]
+}

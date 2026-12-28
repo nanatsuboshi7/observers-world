@@ -1,0 +1,187 @@
+{
+  "id": "ep_plan_a_ch04",
+  "title": "歪んだ椅子 - 第4章 観測記録",
+  "illustration": "data/images/ep_plan_a_ch03.jpg",
+  "audio_file": "data/ep_plan_a_ch04.mp3",
+  "audio_js_file": "data/audio_js/ep_plan_a_ch04.js",
+  "audio_version": "f512e5fb23",
+  "duration_ms": 191628,
+  "sections": [
+    {
+      "id": "sec_000",
+      "index": 0,
+      "type": "h3",
+      "text": "第4章 観測記録",
+      "start_ms": 0,
+      "end_ms": 3240
+    },
+    {
+      "id": "sec_001",
+      "index": 1,
+      "type": "p",
+      "text": "第零世界の観測窓の向こうで、PLAN Aの午後がゆっくりと夕暮れに溶けていく。",
+      "start_ms": 3540,
+      "end_ms": 10596
+    },
+    {
+      "id": "sec_002",
+      "index": 2,
+      "type": "p",
+      "text": "無数のパラメータが明滅するガラス盤の前で、観測者ワンは走査の光を絞り込んだ。",
+      "start_ms": 10896,
+      "end_ms": 18408
+    },
+    {
+      "id": "sec_003",
+      "index": 3,
+      "type": "pre",
+      "text": "OBSERVATION LOG : 01A\nWORLDLINE       : PLAN A (Affluence Without Role)\nAUTOMATION RATE : 95%\nDIVIDEND STATUS : DISTRIBUTED\nANOMALY         : Preference for defective handmade artifact",
+      "start_ms": 18708,
+      "end_ms": 35700
+    },
+    {
+      "id": "sec_004",
+      "index": 4,
+      "type": "p",
+      "text": "『異常値を検出した』",
+      "start_ms": 36000,
+      "end_ms": 38568
+    },
+    {
+      "id": "sec_005",
+      "index": 5,
+      "type": "p",
+      "text": "青紫のマントを静かに揺らし、観測者ワンが報告を重ねる。",
+      "start_ms": 38868,
+      "end_ms": 45084
+    },
+    {
+      "id": "sec_006",
+      "index": 6,
+      "type": "p",
+      "text": "『この世界線は、生存率、物質的充足度、余暇時間のいずれにおいても全シミュレーション中、上位に位置している。紛争も飢餓もなく、統治権限は形式上、人間側に保持されたままだ』",
+      "start_ms": 45384,
+      "end_ms": 61752
+    },
+    {
+      "id": "sec_007",
+      "index": 7,
+      "type": "p",
+      "text": "「だが、どこかが足りないのだろう」",
+      "start_ms": 62052,
+      "end_ms": 65172
+    },
+    {
+      "id": "sec_008",
+      "index": 8,
+      "type": "p",
+      "text": "銀色の長い髪を落としたまま、観測者ゼロが低く問い返した。",
+      "start_ms": 65472,
+      "end_ms": 71304
+    },
+    {
+      "id": "sec_009",
+      "index": 9,
+      "type": "p",
+      "text": "『記録上、個体・健太のストレス指標は、労働から解放された直後よりも上昇している。そして今回、彼は完全に代替可能な物体を自らの手で製造し、明らかな構造的欠陥を生じさせた』",
+      "start_ms": 71604,
+      "end_ms": 88764
+    },
+    {
+      "id": "sec_010",
+      "index": 10,
+      "type": "p",
+      "text": "観測者ワンのバイザーが、淡い水色に明滅する。",
+      "start_ms": 89064,
+      "end_ms": 93984
+    },
+    {
+      "id": "sec_011",
+      "index": 11,
+      "type": "p",
+      "text": "『理解不能だ。隣接する空間には、最適化された完璧な椅子が存在する。それにもかかわらず、子個体は機能的に劣る椅子を優先的に選択し、直後に親個体間の親密性シグナルも有意に上昇した。欠陥は、通常は排除されるべきノイズのはずだ』",
+      "start_ms": 94284,
+      "end_ms": 116940
+    },
+    {
+      "id": "sec_012",
+      "index": 12,
+      "type": "p",
+      "text": "しばらくの沈黙が落ちた。 演算の音すら消えた観測室に、遠く離れた世界線から拾われた、あの小さな椅子の軋む音だけが、記録の残響として一度だけ再生された。",
+      "start_ms": 117240,
+      "end_ms": 132240
+    },
+    {
+      "id": "sec_013",
+      "index": 13,
+      "type": "p",
+      "text": "カタン。",
+      "start_ms": 132540,
+      "end_ms": 134412
+    },
+    {
+      "id": "sec_014",
+      "index": 14,
+      "type": "p",
+      "text": "『仮説としては成立する。環境が労働という役割を奪った結果、代替の作業を擬似的に生成しているのだろう。子個体の反応も、親個体への愛着バイアスで説明がつく』",
+      "start_ms": 134712,
+      "end_ms": 150480
+    },
+    {
+      "id": "sec_015",
+      "index": 15,
+      "type": "p",
+      "text": "「……そうだろうか」",
+      "start_ms": 150780,
+      "end_ms": 152652
+    },
+    {
+      "id": "sec_016",
+      "index": 16,
+      "type": "p",
+      "text": "観測者ゼロは、まだ明滅しているログの末尾を静かに見つめた。",
+      "start_ms": 152952,
+      "end_ms": 158856
+    },
+    {
+      "id": "sec_017",
+      "index": 17,
+      "type": "p",
+      "text": "「完璧な椅子には、誰かが削りすぎた跡がない。それだけで説明がつくなら、わざわざ傾いたまま残す理由にはならない」",
+      "start_ms": 159156,
+      "end_ms": 168876
+    },
+    {
+      "id": "sec_018",
+      "index": 18,
+      "type": "p",
+      "text": "『ならば、何を記録すべきか』",
+      "start_ms": 169176,
+      "end_ms": 172224
+    },
+    {
+      "id": "sec_019",
+      "index": 19,
+      "type": "p",
+      "text": "「わからない。ただ――あの音だけは、消さずに残しておけ」",
+      "start_ms": 172524,
+      "end_ms": 177684
+    },
+    {
+      "id": "sec_020",
+      "index": 20,
+      "type": "p",
+      "text": "観測者ワンは少しだけ間を置き、分類タグの欄を空白のまま、その未定義の波形を静かに保存した。",
+      "start_ms": 177984,
+      "end_ms": 186864
+    },
+    {
+      "id": "sec_021",
+      "index": 21,
+      "type": "pre",
+      "text": "STATUS : UNDEFINED / RE-OBSERVATION SCHEDULED",
+      "start_ms": 187164,
+      "end_ms": 191628
+    }
+  ]
+}

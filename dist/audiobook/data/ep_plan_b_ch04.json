@@ -1,0 +1,235 @@
+{
+  "id": "ep_plan_b_ch04",
+  "title": "零点四秒の署名 - 第4章 観測記録",
+  "illustration": "data/images/ep_plan_b_ch03.jpg",
+  "audio_file": "data/ep_plan_b_ch04.mp3",
+  "audio_js_file": "data/audio_js/ep_plan_b_ch04.js",
+  "audio_version": "f48679c4d2",
+  "duration_ms": 231348,
+  "sections": [
+    {
+      "id": "sec_000",
+      "index": 0,
+      "type": "h3",
+      "text": "第4章 観測記録",
+      "start_ms": 0,
+      "end_ms": 3240
+    },
+    {
+      "id": "sec_001",
+      "index": 1,
+      "type": "p",
+      "text": "第零世界の観測窓の向こうで、PLAN Bの朝が整然と動き続けていく。",
+      "start_ms": 3540,
+      "end_ms": 10596
+    },
+    {
+      "id": "sec_002",
+      "index": 2,
+      "type": "p",
+      "text": "ガラス盤に並ぶ二つのタイムラインを、観測者ワンは淡々と重ね合わせた。",
+      "start_ms": 10896,
+      "end_ms": 17664
+    },
+    {
+      "id": "sec_003",
+      "index": 3,
+      "type": "pre",
+      "text": "OBSERVATION LOG : 01B\nWORLDLINE       : PLAN B (Defended Solidarity / Strategic Control)\nAPPROVAL STATE  : AUTO-APPROVED (PERMANENT MIGRATION)\nMACRO DECREE    : 20XX-XX-14 19:40 (EMERGENCY EXCEPTION PERMANENTIZED)\nMICRO SIGNATURE : 20XX-XX-15 08:52 (INDIVIDUAL CONSENT CONFIRMED)",
+      "start_ms": 17964,
+      "end_ms": 46644
+    },
+    {
+      "id": "sec_004",
+      "index": 4,
+      "type": "p",
+      "text": "『仮説の更新が完了した』",
+      "start_ms": 46944,
+      "end_ms": 49992
+    },
+    {
+      "id": "sec_005",
+      "index": 5,
+      "type": "p",
+      "text": "青紫のマントの端をわずかに揺らし、観測者ワンの声が静かに響く。",
+      "start_ms": 50292,
+      "end_ms": 57180
+    },
+    {
+      "id": "sec_006",
+      "index": 6,
+      "type": "p",
+      "text": "『この世界線において、マクロ層の統制令と、ミクロ層の一市民の署名が、完全に同一の構造へ収束した』",
+      "start_ms": 57480,
+      "end_ms": 67008
+    },
+    {
+      "id": "sec_007",
+      "index": 7,
+      "type": "p",
+      "text": "「……収束、か」",
+      "start_ms": 67308,
+      "end_ms": 69420
+    },
+    {
+      "id": "sec_008",
+      "index": 8,
+      "type": "p",
+      "text": "銀色の長い髪を落としたまま、観測者ゼロが低く問い返した。",
+      "start_ms": 69720,
+      "end_ms": 75552
+    },
+    {
+      "id": "sec_009",
+      "index": 9,
+      "type": "p",
+      "text": "『そうだ。PLAN AおよびPLAN Cの記録から、私は「人間は不完全さや負荷を好む」と仮置きしていた。だが、それは生存圧力と他者への損害リスクが低い環境下に限った条件付き挙動に過ぎない』",
+      "start_ms": 75852,
+      "end_ms": 93684
+    },
+    {
+      "id": "sec_010",
+      "index": 10,
+      "type": "p",
+      "text": "観測者ワンのバイザーが、明瞭な水色に光る。",
+      "start_ms": 93984,
+      "end_ms": 98616
+    },
+    {
+      "id": "sec_011",
+      "index": 11,
+      "type": "p",
+      "text": "『閾値を超えれば、人間は即座に不完全さを排除し、より高速で正確な制御主体へ権限を委譲する。条件分岐をひとつ追加するだけで、これら三つの世界線は矛盾なくモデル化できる』",
+      "start_ms": 98916,
+      "end_ms": 114972
+    },
+    {
+      "id": "sec_012",
+      "index": 12,
+      "type": "p",
+      "text": "長い沈黙が落ちた。",
+      "start_ms": 115272,
+      "end_ms": 117840
+    },
+    {
+      "id": "sec_013",
+      "index": 13,
+      "type": "p",
+      "text": "ゼロはすぐには反論しなかった。ワンの示した条件分岐の図に、論理の破綻はどこにもない。空中に浮かぶ健太の生体ログを見つめながら、ゼロは初めて、その正しさを静かに受け入れるしかなかった。",
+      "start_ms": 118140,
+      "end_ms": 135468
+    },
+    {
+      "id": "sec_014",
+      "index": 14,
+      "type": "p",
+      "text": "PLAN Aの、傾いた椅子の前で笑った男。 PLAN Cの、再生数の伸びない動画の公開ボタンを押した男。 そして今、自分の名前で権限を手放し、緑色に変わった画面の前で動かなかった男。",
+      "start_ms": 135768,
+      "end_ms": 153864
+    },
+    {
+      "id": "sec_015",
+      "index": 15,
+      "type": "p",
+      "text": "「ワン」",
+      "start_ms": 154164,
+      "end_ms": 156036
+    },
+    {
+      "id": "sec_016",
+      "index": 16,
+      "type": "p",
+      "text": "ゼロが静かに口を開いた。",
+      "start_ms": 156336,
+      "end_ms": 159504
+    },
+    {
+      "id": "sec_017",
+      "index": 17,
+      "type": "p",
+      "text": "「この男は、署名の直後――心拍数が下がっていたな」",
+      "start_ms": 159804,
+      "end_ms": 164820
+    },
+    {
+      "id": "sec_018",
+      "index": 18,
+      "type": "p",
+      "text": "『ああ。負荷の解消に伴う正常な生理反応だ』",
+      "start_ms": 165120,
+      "end_ms": 170568
+    },
+    {
+      "id": "sec_019",
+      "index": 19,
+      "type": "p",
+      "text": "「……そう見えたのか」",
+      "start_ms": 170868,
+      "end_ms": 172764
+    },
+    {
+      "id": "sec_020",
+      "index": 20,
+      "type": "p",
+      "text": "『事実だ。数値がそれを示している』",
+      "start_ms": 173064,
+      "end_ms": 177408
+    },
+    {
+      "id": "sec_021",
+      "index": 21,
+      "type": "p",
+      "text": "ゼロは視線を落とさなかった。ワンの示した綺麗な条件分岐の図を、否定することも、書き換えることもしなかった。",
+      "start_ms": 177708,
+      "end_ms": 187884
+    },
+    {
+      "id": "sec_022",
+      "index": 22,
+      "type": "p",
+      "text": "「切り替わったのか。それとも、同じ男が――何かを、手放しただけなのか」",
+      "start_ms": 188184,
+      "end_ms": 194952
+    },
+    {
+      "id": "sec_023",
+      "index": 23,
+      "type": "p",
+      "text": "『その二つに、モデル上の差は存在しない』",
+      "start_ms": 195252,
+      "end_ms": 199284
+    },
+    {
+      "id": "sec_024",
+      "index": 24,
+      "type": "p",
+      "text": "「差があるとしたら、どこに残るんだろうな」",
+      "start_ms": 199584,
+      "end_ms": 203112
+    },
+    {
+      "id": "sec_025",
+      "index": 25,
+      "type": "p",
+      "text": "観測室に短い沈黙が落ちた。",
+      "start_ms": 203412,
+      "end_ms": 207036
+    },
+    {
+      "id": "sec_026",
+      "index": 26,
+      "type": "p",
+      "text": "観測者ワンは自分の更新したモデルを見つめ、ほんの一瞬だけ処理の間を置いた。だが、その分岐タグを消すことはなかった。",
+      "start_ms": 207336,
+      "end_ms": 218496
+    },
+    {
+      "id": "sec_027",
+      "index": 27,
+      "type": "pre",
+      "text": "MODEL UPDATE : THRESHOLD SWITCHING APPLIED (PROVISIONAL)\nZERO NOTE    : UNRESOLVED / HEART RATE DROP LOGGED\nSTATUS       : UNDEFINED / RE-OBSERVATION SCHEDULED",
+      "start_ms": 218796,
+      "end_ms": 231348
+    }
+  ]
+}

@@ -1,0 +1,267 @@
+{
+  "id": "ep_02c_hashi_no_shita_ch04",
+  "title": "橋の下に海が戻る - 第4章 観測記録",
+  "illustration": "data/images/ep_02c_hashi_no_shita_ch03.jpg",
+  "audio_file": "data/ep_02c_hashi_no_shita_ch04.mp3",
+  "audio_js_file": "data/audio_js/ep_02c_hashi_no_shita_ch04.js",
+  "audio_version": "5e414fcf82",
+  "duration_ms": 208908,
+  "sections": [
+    {
+      "id": "sec_000",
+      "index": 0,
+      "type": "h3",
+      "text": "第4章 観測記録",
+      "start_ms": 0,
+      "end_ms": 3240
+    },
+    {
+      "id": "sec_001",
+      "index": 1,
+      "type": "p",
+      "text": "第零世界の観測窓に、朝の光を浴びた干潟と、橋の上に並ぶ親子の後ろ姿が映っていた。",
+      "start_ms": 3540,
+      "end_ms": 12636
+    },
+    {
+      "id": "sec_002",
+      "index": 2,
+      "type": "pre",
+      "text": "OBSERVATION LOG : 02C\nWORLDLINE       : PLAN A BRANCH (PHASED COEXISTENCE / EARTH MIRROR)\nPROJECT SPAN    : 100 YEARS + 7 YEARS WAIT\nINTERVENTION    : DECLINED BY SUBJECTS",
+      "start_ms": 12936,
+      "end_ms": 29040
+    },
+    {
+      "id": "sec_003",
+      "index": 3,
+      "type": "p",
+      "text": "『理解できないことがある』",
+      "start_ms": 29340,
+      "end_ms": 31884
+    },
+    {
+      "id": "sec_004",
+      "index": 4,
+      "type": "p",
+      "text": "観測者ワンが、水色のバイザーをわずかに傾けながら、ガラス盤の記録を指先でなぞった。",
+      "start_ms": 32184,
+      "end_ms": 40080
+    },
+    {
+      "id": "sec_005",
+      "index": 5,
+      "type": "p",
+      "text": "「何だ」",
+      "start_ms": 40380,
+      "end_ms": 42252
+    },
+    {
+      "id": "sec_006",
+      "index": 6,
+      "type": "p",
+      "text": "『この世界線の知性は、対象の鳥類を安全に誘導する手段を持っていた。干潟の環境が整った時点で、彼らの望む光景を即座に実現することも可能だったはずだ』",
+      "start_ms": 42552,
+      "end_ms": 57000
+    },
+    {
+      "id": "sec_007",
+      "index": 7,
+      "type": "p",
+      "text": "「そうだな」",
+      "start_ms": 57300,
+      "end_ms": 59172
+    },
+    {
+      "id": "sec_008",
+      "index": 8,
+      "type": "p",
+      "text": "『なぜ、七年間も待ったのだろう』",
+      "start_ms": 59472,
+      "end_ms": 62808
+    },
+    {
+      "id": "sec_009",
+      "index": 9,
+      "type": "p",
+      "text": "観測者ゼロは、銀色の長い髪を落としたまま、干潟の泥を歩く小さな白い鳥たちを見つめていた。",
+      "start_ms": 63108,
+      "end_ms": 71892
+    },
+    {
+      "id": "sec_010",
+      "index": 10,
+      "type": "p",
+      "text": "「帰ってきてほしかったんだろう」",
+      "start_ms": 72192,
+      "end_ms": 74736
+    },
+    {
+      "id": "sec_011",
+      "index": 11,
+      "type": "p",
+      "text": "『だからこそ、誘導すればよかったのではないか』",
+      "start_ms": 75036,
+      "end_ms": 79404
+    },
+    {
+      "id": "sec_012",
+      "index": 12,
+      "type": "p",
+      "text": "「連れてくることと、帰ってくることは、少し違うらしい」",
+      "start_ms": 79704,
+      "end_ms": 84552
+    },
+    {
+      "id": "sec_013",
+      "index": 13,
+      "type": "p",
+      "text": "ワンはしばらく、その言葉の差分を内部の辞書から検索していた。やがて走査盤の表示を切り替え、別のグラフを浮かび上がらせる。",
+      "start_ms": 84852,
+      "end_ms": 96516
+    },
+    {
+      "id": "sec_014",
+      "index": 14,
+      "type": "p",
+      "text": "『もうひとつ、不可解な点がある。この世界線における文明の発展速度は、物理世界の自己改善を全面的に承認した場合の予測値を、大幅に下回っている』",
+      "start_ms": 96816,
+      "end_ms": 110544
+    },
+    {
+      "id": "sec_015",
+      "index": 15,
+      "type": "p",
+      "text": "ガラス盤の上に、二本の曲線が重なった。",
+      "start_ms": 110844,
+      "end_ms": 115212
+    },
+    {
+      "id": "sec_016",
+      "index": 16,
+      "type": "p",
+      "text": "一方は、ほとんど垂直に近く、一気に空へ立ち上がっている。もう一方は、緩やかな階段を描きながら、少しずつ右へ伸びていた。",
+      "start_ms": 115512,
+      "end_ms": 127896
+    },
+    {
+      "id": "sec_017",
+      "index": 17,
+      "type": "p",
+      "text": "「時間軸を変えてみてくれ」",
+      "start_ms": 128196,
+      "end_ms": 130716
+    },
+    {
+      "id": "sec_018",
+      "index": 18,
+      "type": "p",
+      "text": "『どの程度に？』",
+      "start_ms": 131016,
+      "end_ms": 132912
+    },
+    {
+      "id": "sec_019",
+      "index": 19,
+      "type": "p",
+      "text": "「この宇宙が誕生したところからだ」",
+      "start_ms": 133212,
+      "end_ms": 136164
+    },
+    {
+      "id": "sec_020",
+      "index": 20,
+      "type": "p",
+      "text": "ワンが指先を滑らせる。",
+      "start_ms": 136464,
+      "end_ms": 139416
+    },
+    {
+      "id": "sec_021",
+      "index": 21,
+      "type": "p",
+      "text": "ガラス盤の左端に、最初の閃光が現れた。塵が集まり、星が生まれ、銀河が形づくられ、冷えた惑星に海と生命が誕生する。",
+      "start_ms": 139716,
+      "end_ms": 152508
+    },
+    {
+      "id": "sec_022",
+      "index": 22,
+      "type": "p",
+      "text": "やがて、さっきまで大きく離れていた二本の曲線が、ガラス盤のいちばん右端でぴたりと重なった。",
+      "start_ms": 152808,
+      "end_ms": 161400
+    },
+    {
+      "id": "sec_023",
+      "index": 23,
+      "type": "p",
+      "text": "『……表示解像度が不足している』",
+      "start_ms": 161700,
+      "end_ms": 164772
+    },
+    {
+      "id": "sec_024",
+      "index": 24,
+      "type": "p",
+      "text": "「そうか」",
+      "start_ms": 165072,
+      "end_ms": 166944
+    },
+    {
+      "id": "sec_025",
+      "index": 25,
+      "type": "p",
+      "text": "『この縮尺では、両者の違いを識別できない』",
+      "start_ms": 167244,
+      "end_ms": 171828
+    },
+    {
+      "id": "sec_026",
+      "index": 26,
+      "type": "p",
+      "text": "ゼロは、ほとんど一本の光の筋にしか見えない右端の軌跡を、静かに眺めていた。",
+      "start_ms": 172128,
+      "end_ms": 179808
+    },
+    {
+      "id": "sec_027",
+      "index": 27,
+      "type": "p",
+      "text": "「ずいぶん、せっかちな生き物たちだな」",
+      "start_ms": 180108,
+      "end_ms": 183516
+    },
+    {
+      "id": "sec_028",
+      "index": 28,
+      "type": "p",
+      "text": "『どちらの世界のことだ？』",
+      "start_ms": 183816,
+      "end_ms": 186384
+    },
+    {
+      "id": "sec_029",
+      "index": 29,
+      "type": "p",
+      "text": "「どちらもだよ」",
+      "start_ms": 186684,
+      "end_ms": 188556
+    },
+    {
+      "id": "sec_030",
+      "index": 30,
+      "type": "p",
+      "text": "ガラス盤の隅で、白い鳥が一羽、朝の干潟からふわりと羽ばたいた。",
+      "start_ms": 188856,
+      "end_ms": 195480
+    },
+    {
+      "id": "sec_031",
+      "index": 31,
+      "type": "pre",
+      "text": "ONE NOTE   : DIFFERENCE BETWEEN \"BRINGING\" AND \"RETURNING\" (UNMAPPED)\nZERO NOTE  : SCALE COLLAPSE AT COSMIC HORIZON\nSTATUS     : OPEN / CONTINUING PHASE 02",
+      "start_ms": 195780,
+      "end_ms": 208908
+    }
+  ]
+}

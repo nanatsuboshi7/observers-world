@@ -1,0 +1,401 @@
+{
+  "title": "オムニバス短編集 〜 観察者の世界",
+  "description": "第零世界の超知能が生成した泡世界での人間模様を描くオムニバス小説オーディオブック",
+  "chapters": [
+    {
+      "id": "00_cover",
+      "title": "表紙：オムニバス短編集　観察者の世界",
+      "audio_file": "data/00_cover.mp3",
+      "data_file": "data/00_cover.json",
+      "duration_ms": 4008,
+      "illustration": "data/images/cover.jpg",
+      "audio_js_file": "data/audio_js/00_cover.js",
+      "audio_version": "e06d476d4c"
+    },
+    {
+      "id": "00_prologue",
+      "title": "第零世界 〜 OBSERVATION LOG : 000",
+      "audio_file": "data/00_prologue.mp3",
+      "data_file": "data/00_prologue.json",
+      "duration_ms": 228216,
+      "illustration": "data/images/prologue.jpg",
+      "audio_js_file": "data/audio_js/00_prologue.js",
+      "audio_version": "40fcab490c"
+    },
+    {
+      "id": "ep_plan_a_ch01",
+      "title": "歪んだ椅子 - 第1章 配当の朝",
+      "audio_file": "data/ep_plan_a_ch01.mp3",
+      "data_file": "data/ep_plan_a_ch01.json",
+      "duration_ms": 273288,
+      "illustration": "data/images/ep_plan_a_ch03.jpg",
+      "audio_js_file": "data/audio_js/ep_plan_a_ch01.js",
+      "audio_version": "cd80038f4f"
+    },
+    {
+      "id": "ep_plan_a_ch02",
+      "title": "歪んだ椅子 - 第2章 削りすぎた脚",
+      "audio_file": "data/ep_plan_a_ch02.mp3",
+      "data_file": "data/ep_plan_a_ch02.json",
+      "duration_ms": 213432,
+      "illustration": "data/images/ep_plan_a_ch03.jpg",
+      "audio_js_file": "data/audio_js/ep_plan_a_ch02.js",
+      "audio_version": "245a73b453"
+    },
+    {
+      "id": "ep_plan_a_ch03",
+      "title": "歪んだ椅子 - 第3章 失敗の温もり",
+      "audio_file": "data/ep_plan_a_ch03.mp3",
+      "data_file": "data/ep_plan_a_ch03.json",
+      "duration_ms": 273348,
+      "illustration": "data/images/ep_plan_a_ch03.jpg",
+      "audio_js_file": "data/audio_js/ep_plan_a_ch03.js",
+      "audio_version": "b5e9c21ad1"
+    },
+    {
+      "id": "ep_plan_a_ch04",
+      "title": "歪んだ椅子 - 第4章 観測記録",
+      "audio_file": "data/ep_plan_a_ch04.mp3",
+      "data_file": "data/ep_plan_a_ch04.json",
+      "duration_ms": 191628,
+      "illustration": "data/images/ep_plan_a_ch03.jpg",
+      "audio_js_file": "data/audio_js/ep_plan_a_ch04.js",
+      "audio_version": "f512e5fb23"
+    },
+    {
+      "id": "ep_plan_c_ch01",
+      "title": "遠回りな一編 - 第1章 最適化された夜",
+      "audio_file": "data/ep_plan_c_ch01.mp3",
+      "data_file": "data/ep_plan_c_ch01.json",
+      "duration_ms": 226476,
+      "illustration": "data/images/ep_plan_c_ch03.jpg",
+      "audio_js_file": "data/audio_js/ep_plan_c_ch01.js",
+      "audio_version": "07c88f4094"
+    },
+    {
+      "id": "ep_plan_c_ch02",
+      "title": "遠回りな一編 - 第2章 半秒の余白",
+      "audio_file": "data/ep_plan_c_ch02.mp3",
+      "data_file": "data/ep_plan_c_ch02.json",
+      "duration_ms": 125580,
+      "illustration": "data/images/ep_plan_c_ch03.jpg",
+      "audio_js_file": "data/audio_js/ep_plan_c_ch02.js",
+      "audio_version": "397a7ecd42"
+    },
+    {
+      "id": "ep_plan_c_ch03",
+      "title": "遠回りな一編 - 第3章 二つの再生ボタン",
+      "audio_file": "data/ep_plan_c_ch03.mp3",
+      "data_file": "data/ep_plan_c_ch03.json",
+      "duration_ms": 264552,
+      "illustration": "data/images/ep_plan_c_ch03.jpg",
+      "audio_js_file": "data/audio_js/ep_plan_c_ch03.js",
+      "audio_version": "531cfd8915"
+    },
+    {
+      "id": "ep_plan_c_ch04",
+      "title": "遠回りな一編 - 第4章 観測記録",
+      "audio_file": "data/ep_plan_c_ch04.mp3",
+      "data_file": "data/ep_plan_c_ch04.json",
+      "duration_ms": 253320,
+      "illustration": "data/images/ep_plan_c_ch03.jpg",
+      "audio_js_file": "data/audio_js/ep_plan_c_ch04.js",
+      "audio_version": "4635007b58"
+    },
+    {
+      "id": "ep_plan_b_ch01",
+      "title": "零点四秒の署名 - 第1章 消えない画面",
+      "audio_file": "data/ep_plan_b_ch01.mp3",
+      "data_file": "data/ep_plan_b_ch01.json",
+      "duration_ms": 261084,
+      "illustration": "data/images/ep_plan_b_ch03.jpg",
+      "audio_js_file": "data/audio_js/ep_plan_b_ch01.js",
+      "audio_version": "49d71a6eed"
+    },
+    {
+      "id": "ep_plan_b_ch02",
+      "title": "零点四秒の署名 - 第2章 黄色の線の内側",
+      "audio_file": "data/ep_plan_b_ch02.mp3",
+      "data_file": "data/ep_plan_b_ch02.json",
+      "duration_ms": 318912,
+      "illustration": "data/images/ep_plan_b_ch03.jpg",
+      "audio_js_file": "data/audio_js/ep_plan_b_ch02.js",
+      "audio_version": "742ea57f49"
+    },
+    {
+      "id": "ep_plan_b_ch03",
+      "title": "零点四秒の署名 - 第3章 手放す署名",
+      "audio_file": "data/ep_plan_b_ch03.mp3",
+      "data_file": "data/ep_plan_b_ch03.json",
+      "duration_ms": 235368,
+      "illustration": "data/images/ep_plan_b_ch03.jpg",
+      "audio_js_file": "data/audio_js/ep_plan_b_ch03.js",
+      "audio_version": "4d97cb21fd"
+    },
+    {
+      "id": "ep_plan_b_ch04",
+      "title": "零点四秒の署名 - 第4章 観測記録",
+      "audio_file": "data/ep_plan_b_ch04.mp3",
+      "data_file": "data/ep_plan_b_ch04.json",
+      "duration_ms": 231348,
+      "illustration": "data/images/ep_plan_b_ch03.jpg",
+      "audio_js_file": "data/audio_js/ep_plan_b_ch04.js",
+      "audio_version": "f48679c4d2"
+    },
+    {
+      "id": "ep_plan_d_ch01",
+      "title": "角のない午後 - 第1章 古い設定",
+      "audio_file": "data/ep_plan_d_ch01.mp3",
+      "data_file": "data/ep_plan_d_ch01.json",
+      "duration_ms": 184692,
+      "illustration": "data/images/ep_plan_d_ch03.jpg",
+      "audio_js_file": "data/audio_js/ep_plan_d_ch01.js",
+      "audio_version": "ecee6c98a0"
+    },
+    {
+      "id": "ep_plan_d_ch02",
+      "title": "角のない午後 - 第2章 一週間だけ",
+      "audio_file": "data/ep_plan_d_ch02.mp3",
+      "data_file": "data/ep_plan_d_ch02.json",
+      "duration_ms": 226080,
+      "illustration": "data/images/ep_plan_d_ch03.jpg",
+      "audio_js_file": "data/audio_js/ep_plan_d_ch02.js",
+      "audio_version": "160be9bb45"
+    },
+    {
+      "id": "ep_plan_d_ch03",
+      "title": "角のない午後 - 第3章 角のない午後",
+      "audio_file": "data/ep_plan_d_ch03.mp3",
+      "data_file": "data/ep_plan_d_ch03.json",
+      "duration_ms": 190284,
+      "illustration": "data/images/ep_plan_d_ch03.jpg",
+      "audio_js_file": "data/audio_js/ep_plan_d_ch03.js",
+      "audio_version": "74d70e4bac"
+    },
+    {
+      "id": "ep_plan_d_ch04",
+      "title": "角のない午後 - 第4章 観測記録",
+      "audio_file": "data/ep_plan_d_ch04.mp3",
+      "data_file": "data/ep_plan_d_ch04.json",
+      "duration_ms": 220500,
+      "illustration": "data/images/ep_plan_d_ch03.jpg",
+      "audio_js_file": "data/audio_js/ep_plan_d_ch04.js",
+      "audio_version": "d58e78aad4"
+    },
+    {
+      "id": "ep_plan_s_ch01",
+      "title": "まだ開けていない朝 - 第1章 ふたつのポスター",
+      "audio_file": "data/ep_plan_s_ch01.mp3",
+      "data_file": "data/ep_plan_s_ch01.json",
+      "duration_ms": 211260,
+      "illustration": "data/images/ep_plan_s_ch03.jpg",
+      "audio_js_file": "data/audio_js/ep_plan_s_ch01.js",
+      "audio_version": "6eef072bd0"
+    },
+    {
+      "id": "ep_plan_s_ch02",
+      "title": "まだ開けていない朝 - 第2章 食卓の世論調査",
+      "audio_file": "data/ep_plan_s_ch02.mp3",
+      "data_file": "data/ep_plan_s_ch02.json",
+      "duration_ms": 262332,
+      "illustration": "data/images/ep_plan_s_ch03.jpg",
+      "audio_js_file": "data/audio_js/ep_plan_s_ch02.js",
+      "audio_version": "b60637896e"
+    },
+    {
+      "id": "ep_plan_s_ch03",
+      "title": "まだ開けていない朝 - 第3章 ブースの静寂",
+      "audio_file": "data/ep_plan_s_ch03.mp3",
+      "data_file": "data/ep_plan_s_ch03.json",
+      "duration_ms": 189684,
+      "illustration": "data/images/ep_plan_s_ch03.jpg",
+      "audio_js_file": "data/audio_js/ep_plan_s_ch03.js",
+      "audio_version": "cf2bb6c75d"
+    },
+    {
+      "id": "ep_plan_s_ch04",
+      "title": "まだ開けていない朝 - 第4章 観測記録",
+      "audio_file": "data/ep_plan_s_ch04.mp3",
+      "data_file": "data/ep_plan_s_ch04.json",
+      "duration_ms": 304356,
+      "illustration": "data/images/ep_plan_s_ch03.jpg",
+      "audio_js_file": "data/audio_js/ep_plan_s_ch04.js",
+      "audio_version": "22f7e30d4e"
+    },
+    {
+      "id": "ep_02a_nagi_ch01",
+      "title": "凪 - 第1章 平穏な夜",
+      "audio_file": "data/ep_02a_nagi_ch01.mp3",
+      "data_file": "data/ep_02a_nagi_ch01.json",
+      "duration_ms": 299196,
+      "illustration": "data/images/ep_02a_nagi_ch03.jpg",
+      "audio_js_file": "data/audio_js/ep_02a_nagi_ch01.js",
+      "audio_version": "9a5cb31dd2"
+    },
+    {
+      "id": "ep_02a_nagi_ch02",
+      "title": "凪 - 第2章 不格好な贈り物",
+      "audio_file": "data/ep_02a_nagi_ch02.mp3",
+      "data_file": "data/ep_02a_nagi_ch02.json",
+      "duration_ms": 471384,
+      "illustration": "data/images/ep_02a_nagi_ch03.jpg",
+      "audio_js_file": "data/audio_js/ep_02a_nagi_ch02.js",
+      "audio_version": "7da9db07f8"
+    },
+    {
+      "id": "ep_02a_nagi_ch03",
+      "title": "凪 - 第3章 今日はこのままで",
+      "audio_file": "data/ep_02a_nagi_ch03.mp3",
+      "data_file": "data/ep_02a_nagi_ch03.json",
+      "duration_ms": 267228,
+      "illustration": "data/images/ep_02a_nagi_ch03.jpg",
+      "audio_js_file": "data/audio_js/ep_02a_nagi_ch03.js",
+      "audio_version": "788f3b4350"
+    },
+    {
+      "id": "ep_02a_nagi_ch04",
+      "title": "凪 - 第4章 観測記録",
+      "audio_file": "data/ep_02a_nagi_ch04.mp3",
+      "data_file": "data/ep_02a_nagi_ch04.json",
+      "duration_ms": 244752,
+      "illustration": "data/images/ep_02a_nagi_ch03.jpg",
+      "audio_js_file": "data/audio_js/ep_02a_nagi_ch04.js",
+      "audio_version": "62ebf98399"
+    },
+    {
+      "id": "ep_02b_onaji_e_ch01",
+      "title": "同じ絵 - 第1章 いちばんきれいなところ",
+      "audio_file": "data/ep_02b_onaji_e_ch01.mp3",
+      "data_file": "data/ep_02b_onaji_e_ch01.json",
+      "duration_ms": 306840,
+      "illustration": "data/images/ep_02b_onaji_e_ch03.jpg",
+      "audio_js_file": "data/audio_js/ep_02b_onaji_e_ch01.js",
+      "audio_version": "a3912fdd00"
+    },
+    {
+      "id": "ep_02b_onaji_e_ch02",
+      "title": "同じ絵 - 第2章 お父さんの知らない道",
+      "audio_file": "data/ep_02b_onaji_e_ch02.mp3",
+      "data_file": "data/ep_02b_onaji_e_ch02.json",
+      "duration_ms": 324444,
+      "illustration": "data/images/ep_02b_onaji_e_ch03.jpg",
+      "audio_js_file": "data/audio_js/ep_02b_onaji_e_ch02.js",
+      "audio_version": "cadfb71eca"
+    },
+    {
+      "id": "ep_02b_onaji_e_ch03",
+      "title": "同じ絵 - 第3章 もうすぐ",
+      "audio_file": "data/ep_02b_onaji_e_ch03.mp3",
+      "data_file": "data/ep_02b_onaji_e_ch03.json",
+      "duration_ms": 263232,
+      "illustration": "data/images/ep_02b_onaji_e_ch03.jpg",
+      "audio_js_file": "data/audio_js/ep_02b_onaji_e_ch03.js",
+      "audio_version": "38a8fdfbbd"
+    },
+    {
+      "id": "ep_02b_onaji_e_ch04",
+      "title": "同じ絵 - 第4章 観測記録",
+      "audio_file": "data/ep_02b_onaji_e_ch04.mp3",
+      "data_file": "data/ep_02b_onaji_e_ch04.json",
+      "duration_ms": 186120,
+      "illustration": "data/images/ep_02b_onaji_e_ch03.jpg",
+      "audio_js_file": "data/audio_js/ep_02b_onaji_e_ch04.js",
+      "audio_version": "519c683c11"
+    },
+    {
+      "id": "ep_02c_hashi_no_shita_ch01",
+      "title": "橋の下に海が戻る - 第1章 うちは、どこだ？",
+      "audio_file": "data/ep_02c_hashi_no_shita_ch01.mp3",
+      "data_file": "data/ep_02c_hashi_no_shita_ch01.json",
+      "duration_ms": 172212,
+      "illustration": "data/images/ep_02c_hashi_no_shita_ch03.jpg",
+      "audio_js_file": "data/audio_js/ep_02c_hashi_no_shita_ch01.js",
+      "audio_version": "1bfcd91e92"
+    },
+    {
+      "id": "ep_02c_hashi_no_shita_ch02",
+      "title": "橋の下に海が戻る - 第2章 百年の橋",
+      "audio_file": "data/ep_02c_hashi_no_shita_ch02.mp3",
+      "data_file": "data/ep_02c_hashi_no_shita_ch02.json",
+      "duration_ms": 327672,
+      "illustration": "data/images/ep_02c_hashi_no_shita_ch03.jpg",
+      "audio_js_file": "data/audio_js/ep_02c_hashi_no_shita_ch02.js",
+      "audio_version": "8e53fd625e"
+    },
+    {
+      "id": "ep_02c_hashi_no_shita_ch03",
+      "title": "橋の下に海が戻る - 第3章 あの、鳥がいるあたり",
+      "audio_file": "data/ep_02c_hashi_no_shita_ch03.mp3",
+      "data_file": "data/ep_02c_hashi_no_shita_ch03.json",
+      "duration_ms": 204660,
+      "illustration": "data/images/ep_02c_hashi_no_shita_ch03.jpg",
+      "audio_js_file": "data/audio_js/ep_02c_hashi_no_shita_ch03.js",
+      "audio_version": "43f7f7307c"
+    },
+    {
+      "id": "ep_02c_hashi_no_shita_ch04",
+      "title": "橋の下に海が戻る - 第4章 観測記録",
+      "audio_file": "data/ep_02c_hashi_no_shita_ch04.mp3",
+      "data_file": "data/ep_02c_hashi_no_shita_ch04.json",
+      "duration_ms": 208908,
+      "illustration": "data/images/ep_02c_hashi_no_shita_ch03.jpg",
+      "audio_js_file": "data/audio_js/ep_02c_hashi_no_shita_ch04.js",
+      "audio_version": "5e414fcf82"
+    },
+    {
+      "id": "ep_02e_hirakareta_asa_ch01",
+      "title": "開かれた朝 - 第1章 軽やかな階段",
+      "audio_file": "data/ep_02e_hirakareta_asa_ch01.mp3",
+      "data_file": "data/ep_02e_hirakareta_asa_ch01.json",
+      "duration_ms": 218472,
+      "illustration": "data/images/ep_02e_hirakareta_asa_ch03.jpg",
+      "audio_js_file": "data/audio_js/ep_02e_hirakareta_asa_ch01.js",
+      "audio_version": "b973bdfb24"
+    },
+    {
+      "id": "ep_02e_hirakareta_asa_ch02",
+      "title": "開かれた朝 - 第2章 光の筋",
+      "audio_file": "data/ep_02e_hirakareta_asa_ch02.mp3",
+      "data_file": "data/ep_02e_hirakareta_asa_ch02.json",
+      "duration_ms": 266820,
+      "illustration": "data/images/ep_02e_hirakareta_asa_ch03.jpg",
+      "audio_js_file": "data/audio_js/ep_02e_hirakareta_asa_ch02.js",
+      "audio_version": "298368502d"
+    },
+    {
+      "id": "ep_02e_hirakareta_asa_ch03",
+      "title": "開かれた朝 - 第3章 空を見上げる",
+      "audio_file": "data/ep_02e_hirakareta_asa_ch03.mp3",
+      "data_file": "data/ep_02e_hirakareta_asa_ch03.json",
+      "duration_ms": 262188,
+      "illustration": "data/images/ep_02e_hirakareta_asa_ch03.jpg",
+      "audio_js_file": "data/audio_js/ep_02e_hirakareta_asa_ch03.js",
+      "audio_version": "2ad2b6970d"
+    },
+    {
+      "id": "ep_02e_hirakareta_asa_ch04",
+      "title": "開かれた朝 - 第4章 観測記録",
+      "audio_file": "data/ep_02e_hirakareta_asa_ch04.mp3",
+      "data_file": "data/ep_02e_hirakareta_asa_ch04.json",
+      "duration_ms": 202452,
+      "illustration": "data/images/ep_02e_hirakareta_asa_ch03.jpg",
+      "audio_js_file": "data/audio_js/ep_02e_hirakareta_asa_ch04.js",
+      "audio_version": "cd848fd26b"
+    },
+    {
+      "id": "99_epilogue",
+      "title": "観測終焉の時 〜 OBSERVATION LOG : ∞",
+      "audio_file": "data/99_epilogue.mp3",
+      "data_file": "data/99_epilogue.json",
+      "duration_ms": 246036,
+      "illustration": "data/images/epilogue.jpg",
+      "audio_js_file": "data/audio_js/99_epilogue.js",
+      "audio_version": "07496028c4"
+    }
+  ],
+  "reader_config": {
+    "default_playback_rate": 1.2
+  },
+  "short_title": "観察者の世界",
+  "artist": "観察者の世界"
+}

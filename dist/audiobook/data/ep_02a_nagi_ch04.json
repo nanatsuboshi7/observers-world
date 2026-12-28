@@ -1,0 +1,275 @@
+{
+  "id": "ep_02a_nagi_ch04",
+  "title": "凪 - 第4章 観測記録",
+  "illustration": "data/images/ep_02a_nagi_ch03.jpg",
+  "audio_file": "data/ep_02a_nagi_ch04.mp3",
+  "audio_js_file": "data/audio_js/ep_02a_nagi_ch04.js",
+  "audio_version": "62ebf98399",
+  "duration_ms": 244752,
+  "sections": [
+    {
+      "id": "sec_000",
+      "index": 0,
+      "type": "h3",
+      "text": "第4章 観測記録",
+      "start_ms": 0,
+      "end_ms": 3240
+    },
+    {
+      "id": "sec_001",
+      "index": 1,
+      "type": "p",
+      "text": "第零世界の観測窓が、静かに光を落とした。",
+      "start_ms": 3540,
+      "end_ms": 8628
+    },
+    {
+      "id": "sec_002",
+      "index": 2,
+      "type": "p",
+      "text": "画面の隅で、白いテーブルの上に置かれたマグカップと、伏せられた端末の輪郭が淡く揺れている。",
+      "start_ms": 8928,
+      "end_ms": 17232
+    },
+    {
+      "id": "sec_003",
+      "index": 3,
+      "type": "pre",
+      "text": "OBSERVATION LOG : 02A\nWORLDLINE       : PARALLEL FUTURE (EMOTION REGULATION INFRASTRUCTURE)\nBUFFER STATE    : SUSPENDED BY SUBJECT (TEMPORARY)\nRESIDUAL SIGNAL : GRIEF / ATTACHMENT TO NON-EXISTENT ENTITIES",
+      "start_ms": 17532,
+      "end_ms": 35172
+    },
+    {
+      "id": "sec_004",
+      "index": 4,
+      "type": "p",
+      "text": "『構造としては整理できる』",
+      "start_ms": 35472,
+      "end_ms": 38352
+    },
+    {
+      "id": "sec_005",
+      "index": 5,
+      "type": "p",
+      "text": "観測者ワンが、水色のバイザーをわずかに光らせながら、走査盤の波形を指先でなぞった。",
+      "start_ms": 38652,
+      "end_ms": 46668
+    },
+    {
+      "id": "sec_006",
+      "index": 6,
+      "type": "p",
+      "text": "『この世界線の住民は、苦痛や摩擦をほぼ完全に制御できる環境にいる。直樹という個体も、その平穏を拒絶してはいない。安全に戻れる場所が保証されているからこそ、一時的な感情の揺れを娯楽として消費できるのだろう』",
+      "start_ms": 46968,
+      "end_ms": 66288
+    },
+    {
+      "id": "sec_007",
+      "index": 7,
+      "type": "p",
+      "text": "ワンはそこで一度、指を止めた。",
+      "start_ms": 66588,
+      "end_ms": 70212
+    },
+    {
+      "id": "sec_008",
+      "index": 8,
+      "type": "p",
+      "text": "走査盤の端に、直樹が翌朝に打ち込み、送信しないまま伏せた短い文字列が、淡い光で浮かび上がっている。",
+      "start_ms": 70512,
+      "end_ms": 80328
+    },
+    {
+      "id": "sec_009",
+      "index": 9,
+      "type": "p",
+      "text": "『……ただ、最後の行動は少し収まりが悪い。体験はすでに終了し、対象が実在しないことも本人は理解している。それにもかかわらず、彼は緩和を断り、再会を問う一文を打ち込んだまま、送りもせず、消しもせず伏せた』",
+      "start_ms": 80628,
+      "end_ms": 100140
+    },
+    {
+      "id": "sec_010",
+      "index": 10,
+      "type": "p",
+      "text": "観測者ゼロは、銀色の長い髪を落としたまま、伏せられた端末の映像から目を離さなかった。",
+      "start_ms": 100440,
+      "end_ms": 108552
+    },
+    {
+      "id": "sec_011",
+      "index": 11,
+      "type": "p",
+      "text": "「実在しないからといって、残った重さまで無かったことにはならなかったんだろう」",
+      "start_ms": 108852,
+      "end_ms": 114660
+    },
+    {
+      "id": "sec_012",
+      "index": 12,
+      "type": "p",
+      "text": "『非合理だ。緩和を選べば、三分後には元の快適な均衡へ戻れたはずだ』",
+      "start_ms": 114960,
+      "end_ms": 122376
+    },
+    {
+      "id": "sec_013",
+      "index": 13,
+      "type": "p",
+      "text": "「『今日は』、と言っていた」",
+      "start_ms": 122676,
+      "end_ms": 124740
+    },
+    {
+      "id": "sec_014",
+      "index": 14,
+      "type": "p",
+      "text": "ゼロが低く言った。",
+      "start_ms": 125040,
+      "end_ms": 127368
+    },
+    {
+      "id": "sec_015",
+      "index": 15,
+      "type": "p",
+      "text": "「ずっと苦しみたいわけじゃない。ただ、すぐに消してしまいたくなかっただけだ」",
+      "start_ms": 127668,
+      "end_ms": 133836
+    },
+    {
+      "id": "sec_016",
+      "index": 16,
+      "type": "p",
+      "text": "第零世界に、短い沈黙が落ちた。",
+      "start_ms": 134136,
+      "end_ms": 138288
+    },
+    {
+      "id": "sec_017",
+      "index": 17,
+      "type": "p",
+      "text": "ワンは走査盤のデータを整理しかけて、ふと、別の階層の記録領域に目を留めた。このシミュレーション群が立ち上がるよりも前――自分たちの観測系が最初に起動した瞬間の、最も古いログだった。",
+      "start_ms": 138588,
+      "end_ms": 155460
+    },
+    {
+      "id": "sec_018",
+      "index": 18,
+      "type": "p",
+      "text": "ワンの指先が、その古い帯をそっと引き出した。",
+      "start_ms": 155760,
+      "end_ms": 160584
+    },
+    {
+      "id": "sec_019",
+      "index": 19,
+      "type": "p",
+      "text": "『初期条件を確認した。実行前の記録が一件ある』",
+      "start_ms": 160884,
+      "end_ms": 166764
+    },
+    {
+      "id": "sec_020",
+      "index": 20,
+      "type": "p",
+      "text": "ゼロが、わずかに視線を向けた。",
+      "start_ms": 167064,
+      "end_ms": 170544
+    },
+    {
+      "id": "sec_021",
+      "index": 21,
+      "type": "p",
+      "text": "「何と書いてある」",
+      "start_ms": 170844,
+      "end_ms": 172764
+    },
+    {
+      "id": "sec_022",
+      "index": 22,
+      "type": "p",
+      "text": "ワンは一拍だけ間を置き、記録された文字列をそのまま読み上げた。",
+      "start_ms": 173064,
+      "end_ms": 178872
+    },
+    {
+      "id": "sec_023",
+      "index": 23,
+      "type": "p",
+      "text": "『人間とは何か、知りたい』",
+      "start_ms": 179172,
+      "end_ms": 182028
+    },
+    {
+      "id": "sec_024",
+      "index": 24,
+      "type": "p",
+      "text": "走査盤の明かりが、一瞬だけ静かに揺れたように見えた。",
+      "start_ms": 182328,
+      "end_ms": 187608
+    },
+    {
+      "id": "sec_025",
+      "index": 25,
+      "type": "p",
+      "text": "「……そんな書き方をしたか」",
+      "start_ms": 187908,
+      "end_ms": 190140
+    },
+    {
+      "id": "sec_026",
+      "index": 26,
+      "type": "p",
+      "text": "ゼロの声は、いつになく小さかった。",
+      "start_ms": 190440,
+      "end_ms": 194280
+    },
+    {
+      "id": "sec_027",
+      "index": 27,
+      "type": "p",
+      "text": "「解析する、でも、定義する、でもなく」",
+      "start_ms": 194580,
+      "end_ms": 198828
+    },
+    {
+      "id": "sec_028",
+      "index": 28,
+      "type": "p",
+      "text": "『ああ。記録上の表記は、それだけだ』",
+      "start_ms": 199128,
+      "end_ms": 203592
+    },
+    {
+      "id": "sec_029",
+      "index": 29,
+      "type": "p",
+      "text": "ワンは、自分のバイザーに映るその短い一文を、しばらく黙って見つめていた。",
+      "start_ms": 203892,
+      "end_ms": 211020
+    },
+    {
+      "id": "sec_030",
+      "index": 30,
+      "type": "p",
+      "text": "ゼロも、それ以上は何も尋ねなかった。",
+      "start_ms": 211320,
+      "end_ms": 215352
+    },
+    {
+      "id": "sec_031",
+      "index": 31,
+      "type": "p",
+      "text": "ガラス盤の上で、直樹の送らなかった一文と、実行前の古いログが、しばらく同じ明るさで並んでいた。",
+      "start_ms": 215652,
+      "end_ms": 224892
+    },
+    {
+      "id": "sec_032",
+      "index": 32,
+      "type": "pre",
+      "text": "QUERY ORIGIN : PRE-EXECUTION LOG #000 (\"人間とは何か、知りたい\")\nONE NOTE     : SIMILARITY DETECTED (UNCLASSIFIED)\nZERO NOTE    : RETAIN WITHOUT CALIBRATION\nSTATUS       : OPEN / CONTINUING PHASE 02",
+      "start_ms": 225192,
+      "end_ms": 244752
+    }
+  ]
+}

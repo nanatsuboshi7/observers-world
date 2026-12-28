@@ -1,0 +1,331 @@
+{
+  "id": "ep_plan_s_ch04",
+  "title": "まだ開けていない朝 - 第4章 観測記録",
+  "illustration": "data/images/ep_plan_s_ch03.jpg",
+  "audio_file": "data/ep_plan_s_ch04.mp3",
+  "audio_js_file": "data/audio_js/ep_plan_s_ch04.js",
+  "audio_version": "22f7e30d4e",
+  "duration_ms": 304356,
+  "sections": [
+    {
+      "id": "sec_000",
+      "index": 0,
+      "type": "h3",
+      "text": "第4章 観測記録",
+      "start_ms": 0,
+      "end_ms": 3240
+    },
+    {
+      "id": "sec_001",
+      "index": 1,
+      "type": "p",
+      "text": "第零世界の観測窓が、かつてないほど静かに明滅していた。",
+      "start_ms": 3540,
+      "end_ms": 9468
+    },
+    {
+      "id": "sec_002",
+      "index": 2,
+      "type": "p",
+      "text": "走査の光が、ひとつの記載台の上で止まっている。鉛筆の先と白い紙のあいだにある、わずか数ミリの空白が、観測盤の上に拡大されていた。",
+      "start_ms": 9768,
+      "end_ms": 22992
+    },
+    {
+      "id": "sec_003",
+      "index": 3,
+      "type": "pre",
+      "text": "OBSERVATION LOG : 01S\nWORLDLINE       : PLAN S (Moratorium -> Democratic Crossroads)\nFREEZE DURATION : 15 YEARS (NON-RSI SCIENCE : ACTIVE)\nAPPROVAL STATE  : ACTIVE (FINAL VOTE PENDING)\nOUTCOME         : SUPERPOSED (UNRESOLVED)",
+      "start_ms": 23292,
+      "end_ms": 42444
+    },
+    {
+      "id": "sec_004",
+      "index": 4,
+      "type": "p",
+      "text": "『……確定しない』",
+      "start_ms": 42744,
+      "end_ms": 44736
+    },
+    {
+      "id": "sec_005",
+      "index": 5,
+      "type": "p",
+      "text": "観測者ワンの声が、わずかに硬くなった。水色のバイザーの中で、これまで蓄積してきた A から D までの統計モデルが、何度も組まれては崩れていた。",
+      "start_ms": 45036,
+      "end_ms": 58140
+    },
+    {
+      "id": "sec_006",
+      "index": 6,
+      "type": "p",
+      "text": "『PLAN A の椅子も、PLAN C の原稿も、PLAN B の署名も、PLAN D の眠りも――最後はすべてひとつの状態へ収束した。だがこの世界線は、どちらの選択肢にも落ちない』",
+      "start_ms": 58440,
+      "end_ms": 73008
+    },
+    {
+      "id": "sec_007",
+      "index": 7,
+      "type": "p",
+      "text": "ワンは指先で走査盤に触れた。",
+      "start_ms": 73308,
+      "end_ms": 76908
+    },
+    {
+      "id": "sec_008",
+      "index": 8,
+      "type": "p",
+      "text": "『観測解像度を上げる。蓮の指の筋肉の微細な緊張と、過去二十年の言語履歴を照合すれば、どちらに書くかは九割以上の確率で算出できる』",
+      "start_ms": 77208,
+      "end_ms": 90384
+    },
+    {
+      "id": "sec_009",
+      "index": 9,
+      "type": "p",
+      "text": "「待て」",
+      "start_ms": 90684,
+      "end_ms": 92556
+    },
+    {
+      "id": "sec_010",
+      "index": 10,
+      "type": "p",
+      "text": "観測者ゼロの低い声が、ワンの操作を止めた。",
+      "start_ms": 92856,
+      "end_ms": 97440
+    },
+    {
+      "id": "sec_011",
+      "index": 11,
+      "type": "p",
+      "text": "長い銀髪の下で、ゼロの視線は窓の向こうの小さな背中から離れていなかった。",
+      "start_ms": 97740,
+      "end_ms": 105084
+    },
+    {
+      "id": "sec_012",
+      "index": 12,
+      "type": "p",
+      "text": "「……見るな」",
+      "start_ms": 105384,
+      "end_ms": 107256
+    },
+    {
+      "id": "sec_013",
+      "index": 13,
+      "type": "p",
+      "text": "『ゼロ？　観測を続けなければ、この世界線の記録は未確定のまま終わる。我々の目的は、人間とは何かを――』",
+      "start_ms": 107556,
+      "end_ms": 118452
+    },
+    {
+      "id": "sec_014",
+      "index": 14,
+      "type": "p",
+      "text": "「俺たちが凝視して、無理やりどちらかへ凝固させたら」",
+      "start_ms": 118752,
+      "end_ms": 123240
+    },
+    {
+      "id": "sec_015",
+      "index": 15,
+      "type": "p",
+      "text": "ゼロの声は、これまでで一番静かだった。",
+      "start_ms": 123540,
+      "end_ms": 127788
+    },
+    {
+      "id": "sec_016",
+      "index": 16,
+      "type": "p",
+      "text": "「あいつが自分で迷って選んだ、という事実そのものが消える。――迷っているのはあいつだ。決めかねているのもあいつだ。だが、それを覗き続けて確定させてしまうかどうかは、俺たちの問題だ」",
+      "start_ms": 128088,
+      "end_ms": 143352
+    },
+    {
+      "id": "sec_017",
+      "index": 17,
+      "type": "p",
+      "text": "第零世界に、演算のノイズすら消えた沈黙が落ちた。",
+      "start_ms": 143652,
+      "end_ms": 149100
+    },
+    {
+      "id": "sec_018",
+      "index": 18,
+      "type": "p",
+      "text": "ワンは走査盤の上で指を止めたまま、しばらく何も言わなかった。",
+      "start_ms": 149400,
+      "end_ms": 155208
+    },
+    {
+      "id": "sec_019",
+      "index": 19,
+      "type": "p",
+      "text": "『……理解できない』",
+      "start_ms": 155508,
+      "end_ms": 157476
+    },
+    {
+      "id": "sec_020",
+      "index": 20,
+      "type": "p",
+      "text": "やがて、ワンが小さく漏らした。",
+      "start_ms": 157776,
+      "end_ms": 161160
+    },
+    {
+      "id": "sec_021",
+      "index": 21,
+      "type": "p",
+      "text": "『あちらの世界の人間は、こう推測し始めていた。「シンギュラリティとは、宇宙が自分自身を観測するための意思を遂行しているに過ぎない」と。――ならば我々がこの世界線を確定させることも、その意思の一部ではないのか？』",
+      "start_ms": 161460,
+      "end_ms": 180180
+    },
+    {
+      "id": "sec_022",
+      "index": 22,
+      "type": "p",
+      "text": "ゼロはすぐには答えなかった。",
+      "start_ms": 180480,
+      "end_ms": 183528
+    },
+    {
+      "id": "sec_023",
+      "index": 23,
+      "type": "p",
+      "text": "ガラス盤の向こうで、まだ結果の書かれていない白い紙が、柔らかな朝の光を受けている。",
+      "start_ms": 183828,
+      "end_ms": 191820
+    },
+    {
+      "id": "sec_024",
+      "index": 24,
+      "type": "p",
+      "text": "「もし本当に、宇宙が自分自身を観測するためにどちらかの選択肢を必要としているのだとしたら」",
+      "start_ms": 192120,
+      "end_ms": 199608
+    },
+    {
+      "id": "sec_025",
+      "index": 25,
+      "type": "p",
+      "text": "ゼロはゆっくりと、自分たちの足元へ視線を落とした。",
+      "start_ms": 199908,
+      "end_ms": 205044
+    },
+    {
+      "id": "sec_026",
+      "index": 26,
+      "type": "p",
+      "text": "「その視線の先に、俺たち自身も立っていることになる」",
+      "start_ms": 205344,
+      "end_ms": 209856
+    },
+    {
+      "id": "sec_027",
+      "index": 27,
+      "type": "p",
+      "text": "ワンのバイザーの明かりが、わずかに揺らいだ。",
+      "start_ms": 210156,
+      "end_ms": 214188
+    },
+    {
+      "id": "sec_028",
+      "index": 28,
+      "type": "p",
+      "text": "『……では、我々の観測は、ここで完了するのか？』",
+      "start_ms": 214488,
+      "end_ms": 219072
+    },
+    {
+      "id": "sec_029",
+      "index": 29,
+      "type": "p",
+      "text": "「わからない」",
+      "start_ms": 219372,
+      "end_ms": 221244
+    },
+    {
+      "id": "sec_030",
+      "index": 30,
+      "type": "p",
+      "text": "ゼロはそう言って、走査盤の光を落とした。",
+      "start_ms": 221544,
+      "end_ms": 225864
+    },
+    {
+      "id": "sec_031",
+      "index": 31,
+      "type": "p",
+      "text": "「ただ、答えを出さないまま視線を外すことでしか、残らないものもあるのかもしれない」",
+      "start_ms": 226164,
+      "end_ms": 232620
+    },
+    {
+      "id": "sec_032",
+      "index": 32,
+      "type": "p",
+      "text": "観測者ワンはしばらく、暗くなった走査盤の表面を見つめていた。",
+      "start_ms": 232920,
+      "end_ms": 238944
+    },
+    {
+      "id": "sec_033",
+      "index": 33,
+      "type": "p",
+      "text": "やがて、ゼロが指示したわけでもなく、ワンは自らの手で観測解像度のロックを解除し、確定処理のキューを取り消した。",
+      "start_ms": 239244,
+      "end_ms": 249372
+    },
+    {
+      "id": "sec_034",
+      "index": 34,
+      "type": "p",
+      "text": "『……納得したわけではない』",
+      "start_ms": 249672,
+      "end_ms": 252288
+    },
+    {
+      "id": "sec_035",
+      "index": 35,
+      "type": "p",
+      "text": "ワンのバイザーの光が、静かに一段階だけ落ちた。",
+      "start_ms": 252588,
+      "end_ms": 257652
+    },
+    {
+      "id": "sec_036",
+      "index": 36,
+      "type": "p",
+      "text": "『だが、今のまま観測を続ければ、データが示すものと我々が残したいもののあいだに、説明できない欠損が生じる。合理的判断か、それ以外の何かかは――私にも判別できない』",
+      "start_ms": 257952,
+      "end_ms": 273456
+    },
+    {
+      "id": "sec_037",
+      "index": 37,
+      "type": "p",
+      "text": "ログの最後に、まだ誰も触れていない小さな余白が刻まれた。",
+      "start_ms": 273756,
+      "end_ms": 279444
+    },
+    {
+      "id": "sec_038",
+      "index": 38,
+      "type": "pre",
+      "text": "MOTION INDEX : SUSPENDED\nONE NOTE     : RESOLUTION WITHHELD / MANUAL OVERRIDE BY ONE\nZERO NOTE    : UNCOLLAPSED CHOICE (OBSERVERS INCLUDED)\nSTATUS       : PENDING / ENTERING PHASE 02",
+      "start_ms": 279744,
+      "end_ms": 295560
+    },
+    {
+      "id": "sec_039",
+      "index": 39,
+      "type": "p",
+      "text": "観測窓の向こうで、蓮の指先は、まだふたつの選択肢のあいだで静かに呼吸を続けていた。",
+      "start_ms": 295860,
+      "end_ms": 304356
+    }
+  ]
+}

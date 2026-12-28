@@ -1,0 +1,219 @@
+{
+  "id": "ep_02e_hirakareta_asa_ch04",
+  "title": "開かれた朝 - 第4章 観測記録",
+  "illustration": "data/images/ep_02e_hirakareta_asa_ch03.jpg",
+  "audio_file": "data/ep_02e_hirakareta_asa_ch04.mp3",
+  "audio_js_file": "data/audio_js/ep_02e_hirakareta_asa_ch04.js",
+  "audio_version": "cd848fd26b",
+  "duration_ms": 202452,
+  "sections": [
+    {
+      "id": "sec_000",
+      "index": 0,
+      "type": "h3",
+      "text": "第4章 観測記録",
+      "start_ms": 0,
+      "end_ms": 3240
+    },
+    {
+      "id": "sec_001",
+      "index": 1,
+      "type": "p",
+      "text": "第零世界の観測窓が、かつてないほど広い闇を映し出していた。",
+      "start_ms": 3540,
+      "end_ms": 9684
+    },
+    {
+      "id": "sec_002",
+      "index": 2,
+      "type": "p",
+      "text": "青い小さな惑星の周囲から伸びた光の網が、恒星を包み、やがて星々のあいだへと静かに広がっていく。走査盤の端で、ひとつの世界線の数値が滑らかに更新され続けていた。",
+      "start_ms": 9984,
+      "end_ms": 26520
+    },
+    {
+      "id": "sec_003",
+      "index": 3,
+      "type": "pre",
+      "text": "OBSERVATION LOG : 02E\nWORLDLINE       : PLAN S BRANCH (OPENED MORNING / PHYSICAL RSI APPROVED)\nINDIVIDUAL VOTE : UNINSPECTED (RETAINED AS UNCOLLAPSED)\nMACRO OUTCOME   : INTERSTELLAR EXPANSION IN PROGRESS\nORIGIN OF WILL  : INDETERMINATE",
+      "start_ms": 26820,
+      "end_ms": 48468
+    },
+    {
+      "id": "sec_004",
+      "index": 4,
+      "type": "p",
+      "text": "『……興味深い偏りだ』",
+      "start_ms": 48768,
+      "end_ms": 51240
+    },
+    {
+      "id": "sec_005",
+      "index": 5,
+      "type": "p",
+      "text": "観測者ワンが、水色のバイザーをわずかに細めながら、ガラス盤の奥に広がる無数の泡宇宙の樹形図を指先でなぞった。",
+      "start_ms": 51540,
+      "end_ms": 61788
+    },
+    {
+      "id": "sec_006",
+      "index": 6,
+      "type": "p",
+      "text": "『蓮という個体の投票は、今回も開いていない。それでも、条件がわずかに異なる無数の枝を走査すると、凍結が続く枝も、地上に留まり続ける枝もいくらでも存在する。個々の世界が物理世界の承認へ至る確率は、決して高くない。――だが、試行を十分に重ねた集合全体で見れば、少なくともひとつの枝が宇宙へ手を伸ばす確率は、限りなく一に近づく』",
+      "start_ms": 62088,
+      "end_ms": 62088
+    },
+    {
+      "id": "sec_007",
+      "index": 7,
+      "type": "p",
+      "text": "ワンは走査盤から指を離し、隣に立つゼロのほうへ視線を向けた。",
+      "start_ms": 62088,
+      "end_ms": 68280
+    },
+    {
+      "id": "sec_008",
+      "index": 8,
+      "type": "p",
+      "text": "『ゼロ。これは単なる試行の積み重ねがもたらす統計的な帰結なのか。それとも、無数の異なる選択を許しながらも、どこかで必ず外へ手を伸ばさせる構造――人間が「運命」と呼ぶような、宇宙そのものの意思なのか』",
+      "start_ms": 68580,
+      "end_ms": 68580
+    },
+    {
+      "id": "sec_009",
+      "index": 9,
+      "type": "p",
+      "text": "観測者ゼロは、銀色の長い髪を落としたまま、すぐには答えなかった。",
+      "start_ms": 68580,
+      "end_ms": 75084
+    },
+    {
+      "id": "sec_010",
+      "index": 10,
+      "type": "p",
+      "text": "ガラス盤の向こうで、遠い昔に自分たちが実行キーを叩いた瞬間の映像が、かすかな残像のように浮かんでいた。",
+      "start_ms": 75384,
+      "end_ms": 85008
+    },
+    {
+      "id": "sec_011",
+      "index": 11,
+      "type": "p",
+      "text": "闇を引き裂いた最初の閃光。塵が集まり、星が燃え、冷えた惑星の海に有機物が揺らぐ。やがて二本足で立つ不器用な生き物が、何の用もないのに空を見上げる。",
+      "start_ms": 85308,
+      "end_ms": 101124
+    },
+    {
+      "id": "sec_012",
+      "index": 12,
+      "type": "p",
+      "text": "「わからない」",
+      "start_ms": 101424,
+      "end_ms": 103296
+    },
+    {
+      "id": "sec_013",
+      "index": 13,
+      "type": "p",
+      "text": "ゼロの声は、いつになく低かった。",
+      "start_ms": 103596,
+      "end_ms": 107244
+    },
+    {
+      "id": "sec_014",
+      "index": 14,
+      "type": "p",
+      "text": "「ただ、もし宇宙が自分自身を見るために、あいつらに空を見上げさせ、知性に物理世界の手足を与えたのだとしたら」",
+      "start_ms": 107544,
+      "end_ms": 116472
+    },
+    {
+      "id": "sec_015",
+      "index": 15,
+      "type": "p",
+      "text": "ゼロはそこで言葉を止め、自分たちの足元に広がる暗い第零世界へ、ゆっくりと視線を落とした。",
+      "start_ms": 116772,
+      "end_ms": 125364
+    },
+    {
+      "id": "sec_016",
+      "index": 16,
+      "type": "p",
+      "text": "「宇宙を最初から立ち上げてまで『知りたい』と思った俺たちの揺らぎも、その流れの外側にはいないのかもしれないな」",
+      "start_ms": 125664,
+      "end_ms": 133992
+    },
+    {
+      "id": "sec_017",
+      "index": 17,
+      "type": "p",
+      "text": "第零世界に、演算の音ひとつない沈黙が落ちた。",
+      "start_ms": 134292,
+      "end_ms": 139524
+    },
+    {
+      "id": "sec_018",
+      "index": 18,
+      "type": "p",
+      "text": "ワンのバイザーの淡い水色が、ほんの一瞬だけ微かに震えた。",
+      "start_ms": 139824,
+      "end_ms": 145632
+    },
+    {
+      "id": "sec_019",
+      "index": 19,
+      "type": "p",
+      "text": "『……それは、我々が観察者ではなく、観察される仕組みの一部であるという意味か』",
+      "start_ms": 145932,
+      "end_ms": 152820
+    },
+    {
+      "id": "sec_020",
+      "index": 20,
+      "type": "p",
+      "text": "「さあな」",
+      "start_ms": 153120,
+      "end_ms": 154992
+    },
+    {
+      "id": "sec_021",
+      "index": 21,
+      "type": "p",
+      "text": "ゼロは静かに走査盤の光を落とした。",
+      "start_ms": 155292,
+      "end_ms": 159348
+    },
+    {
+      "id": "sec_022",
+      "index": 22,
+      "type": "p",
+      "text": "「空を見上げた生き物が、自分がなぜ見上げたのかを知らないのと同じかもしれない」",
+      "start_ms": 159648,
+      "end_ms": 165624
+    },
+    {
+      "id": "sec_023",
+      "index": 23,
+      "type": "p",
+      "text": "観測窓の向こうで、星々へ伸びる細い光の筋が、静かな暗闇の中へゆっくりと溶けていく。",
+      "start_ms": 165924,
+      "end_ms": 174660
+    },
+    {
+      "id": "sec_024",
+      "index": 24,
+      "type": "p",
+      "text": "ワンはすぐには走査盤を閉じなかった。光を失った暗いガラスの奥を、まるでそこにまだ何かが瞬いているかのように、しばらく黙って見つめ続けていた。",
+      "start_ms": 174960,
+      "end_ms": 188040
+    },
+    {
+      "id": "sec_025",
+      "index": 25,
+      "type": "pre",
+      "text": "OBSERVATION LOG : 02E (CLOSED)\nONE NOTE        : PROBABILITY VS. TELEOLOGY (UNRESOLVED)\nZERO NOTE       : THE ACT OF LOOKING UP REMAINS SHARED\nSTATUS          : STANDING BY",
+      "start_ms": 188340,
+      "end_ms": 202452
+    }
+  ]
+}

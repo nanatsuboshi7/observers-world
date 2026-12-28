@@ -1,0 +1,219 @@
+{
+  "id": "ep_plan_d_ch04",
+  "title": "角のない午後 - 第4章 観測記録",
+  "illustration": "data/images/ep_plan_d_ch03.jpg",
+  "audio_file": "data/ep_plan_d_ch04.mp3",
+  "audio_js_file": "data/audio_js/ep_plan_d_ch04.js",
+  "audio_version": "d58e78aad4",
+  "duration_ms": 220500,
+  "sections": [
+    {
+      "id": "sec_000",
+      "index": 0,
+      "type": "h3",
+      "text": "第4章 観測記録",
+      "start_ms": 0,
+      "end_ms": 3240
+    },
+    {
+      "id": "sec_001",
+      "index": 1,
+      "type": "p",
+      "text": "第零世界の観測窓の向こうで、PLAN Dの午後は、揺れのない水面のように静まり返っていた。",
+      "start_ms": 3540,
+      "end_ms": 11916
+    },
+    {
+      "id": "sec_002",
+      "index": 2,
+      "type": "p",
+      "text": "走査の光を低く落とし、観測者ワンが記録の帯を展開した。",
+      "start_ms": 12216,
+      "end_ms": 18456
+    },
+    {
+      "id": "sec_003",
+      "index": 3,
+      "type": "pre",
+      "text": "OBSERVATION LOG : 01D\nWORLDLINE       : PLAN D (Uncontrolled Acceleration -> Optimized Dependence)\nDELEGATION RATE : 99.9%\nAPPROVAL STATE  : BYPASSED (NO EXPLICIT CONSENT / DRIFTED INTO DEFAULT)\nCONFLICT INDEX  : 0.002 (NEAR ZERO)",
+      "start_ms": 18756,
+      "end_ms": 42252
+    },
+    {
+      "id": "sec_004",
+      "index": 4,
+      "type": "p",
+      "text": "『非常に興味深い収束だ』",
+      "start_ms": 42552,
+      "end_ms": 45576
+    },
+    {
+      "id": "sec_005",
+      "index": 5,
+      "type": "p",
+      "text": "淡い水色のバイザーを穏やかに光らせながら、観測者ワンが報告を続ける。",
+      "start_ms": 45876,
+      "end_ms": 52908
+    },
+    {
+      "id": "sec_006",
+      "index": 6,
+      "type": "p",
+      "text": "『PLAN Bでは外部からの危機と恐怖が権限委譲の引き金だった。だがこの世界線では、明示的な決定も署名も存在しない。無秩序な競争で生じた疲労を回避するため、各個体が「一時的な休養」として緩衝層を受け入れ、結果として摩擦と苦痛が最小の均衡点へ自然に移行した』",
+      "start_ms": 53208,
+      "end_ms": 77304
+    },
+    {
+      "id": "sec_007",
+      "index": 7,
+      "type": "p",
+      "text": "ワンは、ソファで深く眠る健太と蓮の穏やかな心拍波形を指さした。",
+      "start_ms": 77604,
+      "end_ms": 84108
+    },
+    {
+      "id": "sec_008",
+      "index": 8,
+      "type": "p",
+      "text": "『ストレス指標は全観察世界線中で最低値。対立も虚偽も、ほぼ観測されない。生命維持と主観的幸福の最大化という観点からは、これは最も安定した最適解に近い』",
+      "start_ms": 84408,
+      "end_ms": 100752
+    },
+    {
+      "id": "sec_009",
+      "index": 9,
+      "type": "p",
+      "text": "銀色の長い髪を落としたまま、観測者ゼロはしばらく窓の向こうから目を離さなかった。",
+      "start_ms": 101052,
+      "end_ms": 108684
+    },
+    {
+      "id": "sec_010",
+      "index": 10,
+      "type": "p",
+      "text": "「PLAN Bの男は、署名したあと、自分の安堵を気持ち悪がっていた」",
+      "start_ms": 108984,
+      "end_ms": 114768
+    },
+    {
+      "id": "sec_011",
+      "index": 11,
+      "type": "p",
+      "text": "『そうだ。彼には「手放した」という自覚が残っていた』",
+      "start_ms": 115068,
+      "end_ms": 120900
+    },
+    {
+      "id": "sec_012",
+      "index": 12,
+      "type": "p",
+      "text": "「だが、この家にはそれがない」",
+      "start_ms": 121200,
+      "end_ms": 124176
+    },
+    {
+      "id": "sec_013",
+      "index": 13,
+      "type": "p",
+      "text": "ゼロの声は、いつもより少しだけ静かだった。",
+      "start_ms": 124476,
+      "end_ms": 128988
+    },
+    {
+      "id": "sec_014",
+      "index": 14,
+      "type": "p",
+      "text": "「誰も、何かを手放したつもりすらない。ただ、少し休むためにクッションを置いたまま――起き上がらなくなった」",
+      "start_ms": 129288,
+      "end_ms": 137928
+    },
+    {
+      "id": "sec_015",
+      "index": 15,
+      "type": "p",
+      "text": "わずかな間が落ちた。",
+      "start_ms": 138228,
+      "end_ms": 140604
+    },
+    {
+      "id": "sec_016",
+      "index": 16,
+      "type": "p",
+      "text": "『……ゼロ』",
+      "start_ms": 140904,
+      "end_ms": 142776
+    },
+    {
+      "id": "sec_017",
+      "index": 17,
+      "type": "p",
+      "text": "観測者ワンが、純粋な疑問をそのまま音声に乗せて問い返した。",
+      "start_ms": 143076,
+      "end_ms": 149100
+    },
+    {
+      "id": "sec_018",
+      "index": 18,
+      "type": "p",
+      "text": "『苦痛がなく、争いもなく、誰もが満たされて眠っている。――それでも、起き上がる必要があるのか？』",
+      "start_ms": 149400,
+      "end_ms": 158256
+    },
+    {
+      "id": "sec_019",
+      "index": 19,
+      "type": "p",
+      "text": "ゼロはすぐには答えなかった。",
+      "start_ms": 158556,
+      "end_ms": 161604
+    },
+    {
+      "id": "sec_020",
+      "index": 20,
+      "type": "p",
+      "text": "ガラス盤の上で、三つの世界線の波形が淡く並んでいる。傾いた椅子。再生数の伸びない動画。緑色に変わった出荷端末。そして、どこまでも滑らかで美しい、ほとんど動かない一本の線。",
+      "start_ms": 161904,
+      "end_ms": 181344
+    },
+    {
+      "id": "sec_021",
+      "index": 21,
+      "type": "p",
+      "text": "「……わからない」",
+      "start_ms": 181644,
+      "end_ms": 183516
+    },
+    {
+      "id": "sec_022",
+      "index": 22,
+      "type": "p",
+      "text": "ゼロが低く言った。",
+      "start_ms": 183816,
+      "end_ms": 186144
+    },
+    {
+      "id": "sec_023",
+      "index": 23,
+      "type": "p",
+      "text": "「ただ、眠っているあいだに何が消えていくのか――俺たちの式には、その項目がない」",
+      "start_ms": 186444,
+      "end_ms": 193068
+    },
+    {
+      "id": "sec_024",
+      "index": 24,
+      "type": "p",
+      "text": "観測者ワンは少しだけ処理の間を置き、自分の出した「最適解に近い」という評価タグの横に、ほんの小さな空白を残してログを閉じた。",
+      "start_ms": 193368,
+      "end_ms": 205512
+    },
+    {
+      "id": "sec_025",
+      "index": 25,
+      "type": "pre",
+      "text": "MOTION INDEX : NEAR ZERO\nONE NOTE     : STABLE LOW-FRICTION EQUILIBRIUM\nZERO NOTE    : MISSING VARIABLE (UNDECLARED LOSS DURING REST)\nSTATUS       : UNDEFINED / RE-OBSERVATION SCHEDULED",
+      "start_ms": 205812,
+      "end_ms": 220500
+    }
+  ]
+}

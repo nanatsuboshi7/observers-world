@@ -1,0 +1,15 @@
+{
+  "episodes": [
+    "00_prologue.md",
+    "ep_plan_a.md",
+    "ep_plan_c.md",
+    "ep_plan_b.md",
+    "ep_plan_d.md",
+    "ep_plan_s.md",
+    "ep_02a_nagi.md",
+    "ep_02b_onaji_e.md",
+    "ep_02c_hashi_no_shita.md",
+    "ep_02e_hirakareta_asa.md",
+    "99_epilogue.md"
+  ]
+}
