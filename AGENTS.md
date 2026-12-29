@@ -13,8 +13,8 @@
 | `work/` | ネタ帳、プロット骨子、作業用ファイル（Git管理外） | **自由編集可** |
 | `src/` | 各エピソードの原稿正本（Markdown） | **指定された章のみ編集可** |
 | `latest/` | ビルド成果物（正規化・結合済み原稿） | **直接編集禁止**（必ずスクリプトで生成） |
-| `scripts/` | ビルド・更新用 Python スクリプト | **保守・実行可** |
-| `tools/audiobook_studio/` | オーサリングWebUIツール（FastAPI / 標準HTTP） | **保守・機能拡張可** |
+| `novel-studio/` | 共通ビルド・オーディオブック製作エンジン（Git サブモジュール） | **直接編集禁止**（`novel-studio` リポジトリ側で保守） |
+| `studio_data/` | 作品固有の辞書・ボイス設定・音声状態・キャッシュ | **ツール経由で更新可** |
 | `dist/audiobook/` | 配布用オーディオブックアセット＆PWAリーダー | **直接編集禁止**（ツールからエクスポート生成） |
 
 - **絶対ルール**: `latest/` および `dist/audiobook/` 配下のファイルを直接修正してはならない。
@@ -80,5 +80,5 @@
 3. 必要に応じて `src/99_epilogue.md`（仮のエピローグ）と `docs/` 各資料の整合性を更新する。
 
 ### B. ビルド・オーディオブック更新
-1. 原稿修正後、`python3 scripts/build.py` で `latest/novel.md` を再生成する。
-2. オーディオブック更新時は `.venv/bin/python scripts/build_audiobook.py` または `.venv/bin/python run_studio.py` を使用する。
+1. 原稿修正後、`python3 novel-studio/scripts/build.py` で `latest/novel.md` を再生成する。
+2. オーディオブック更新時は `.venv/bin/python novel-studio/scripts/build_audiobook.py` または `.venv/bin/python novel-studio/run_studio.py` を使用する。

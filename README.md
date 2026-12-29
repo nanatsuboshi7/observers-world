@@ -12,24 +12,27 @@
 
 ### 1. 統合原稿のビルド
 ```bash
-python3 scripts/build.py
+python3 novel-studio/scripts/build.py
 ```
 `src/` 配下の原稿を `src/book_order.json` の順序で結合し、`latest/novel.md` を生成します。
 
 ### 2. オーディオブック制作環境のセットアップ（初回のみ）
-ステージ1と同じ Python 仮想環境・認証設定をこのディレクトリに用意してください。
-- `.venv/` の作成および必要パッケージの導入
+- 初回クローン時はサブモジュールを取得してください：
+  ```bash
+  git submodule update --init --recursive
+  ```
+- Python 仮想環境（`.venv/`）を作成し、`novel-studio/requirements.txt` を導入してください。
 - Azure TTS を利用する場合は、ルートに `.env`（`AZURE_SPEECH_KEY`, `AZURE_SPEECH_REGION`）を配置（未設定時は Edge-TTS へフォールバック）
 
 ### 3. オーディオブック生成・スタジオ起動
 ```bash
 # 一括差分生成＆配布データ出力
-./.venv/bin/python scripts/build_audiobook.py
+./.venv/bin/python novel-studio/scripts/build_audiobook.py
 
 # ローカルWebスタジオ起動（微調整・辞書校正）
-./.venv/bin/python run_studio.py
+./.venv/bin/python novel-studio/run_studio.py
 ```
 - 制作スタジオ：`http://localhost:8000`
 - 読者ビュー：`http://localhost:8000/reader/`
 
-ツールの詳細は [tools/audiobook_studio/README.md](./tools/audiobook_studio/README.md) を参照してください。
+ツールの詳細は [novel-studio/README.md](./novel-studio/README.md) を参照してください。

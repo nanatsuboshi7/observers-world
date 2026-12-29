@@ -173,8 +173,14 @@
       </div>
     </div>
 
-    <!-- 表示設定ボタン -->
+    <!-- ポータルリンク＆表示設定ボタン -->
     <div class="flex items-center gap-2 shrink-0">
+      <a id="portalLink" href="#" class="hidden px-2.5 py-1.5 rounded-lg hover:bg-black/10 dark:hover:bg-white/10 transition text-xs font-gothic font-medium items-center gap-1 opacity-80 hover:opacity-100" title="本棚へ戻る">
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 10.5L12 3l9 7.5M5 9.5V20h5v-6h4v6h5V9.5"></path>
+        </svg>
+        <span id="portalLinkLabel" class="hidden sm:inline">本棚</span>
+      </a>
       <button id="toggleSettingsBtn" class="p-2 rounded-lg hover:bg-black/10 dark:hover:bg-white/10 transition text-sm font-gothic font-medium flex items-center gap-1" aria-label="表示設定">
         Aa
       </button>
@@ -547,6 +553,7 @@
         this.isPlaying = false;
 
         this.audioCtx = null;
+        this.needsFreshCtxOnGesture = false;
         this.stretcher = null;
         this.activeChunks = [];
         this.nextScheduleCtxTime = 0;
@@ -619,10 +626,32 @@
         });
       }
 
+      _hasUserActivation() {
+        return Boolean(navigator.userActivation && navigator.userActivation.isActive);
+      }
+
+      async _resumeContextWithTimeout(ctx, timeoutMs = 800) {
+        if (!ctx) return false;
+        if (ctx.state === "running") return true;
+        if (ctx.state === "closed") return false;
+        let timer = null;
+        try {
+          const ok = await Promise.race([
+            ctx.resume().then(() => true).catch(() => false),
+            new Promise((resolve) => {
+              timer = setTimeout(() => resolve(false), timeoutMs);
+            })
+          ]);
+          return Boolean(ok && ctx.state === "running");
+        } finally {
+          if (timer) clearTimeout(timer);
+        }
+      }
+
       unload() {
         this.chapterSeq++;
         this.wantPlaying = false;
-        this._teardownActivePlayback();
+        this._teardownActivePlayback({ closeContext: true });
         this._teardownFallbackAudio();
         this.currentChapter = null;
         this.currentMediaSec = 0;
@@ -633,8 +662,12 @@
       async selectChapter(ch, { seekSec = 0, autoPlay = false } = {}) {
         const seq = ++this.chapterSeq;
         this.wantPlaying = Boolean(autoPlay);
-        this._teardownActivePlayback();
-        this._teardownFallbackAudio();
+        // 章の自動遷移時はユーザー操作（User Activation）が存在しないため、
+        // すでにアンロック済みの AudioContext を閉じずに維持して自動再生ブロックを回避する
+        this._teardownActivePlayback({ closeContext: false });
+        if (!autoPlay) {
+          this._teardownFallbackAudio();
+        }
         this.usingFallbackHtmlAudio = false;
 
         this.currentChapter = ch;
@@ -642,13 +675,15 @@
         this.currentMediaSec = Math.max(0, seekSec || 0);
         this.cb.onDurationChange?.(this.durationSec);
         this.cb.onTimeUpdate?.(this.currentMediaSec, this.durationSec);
-        this.cb.onPlayStateChange?.(false);
+        if (!autoPlay) {
+          this.cb.onPlayStateChange?.(false);
+        }
 
         if (!ch) return;
 
         if (autoPlay) {
           await this.play();
-        } else {
+        } else if (seq === this.chapterSeq) {
           // 再生待機中もバックグラウンドで対象章のバイナリだけ静かにキャッシュしておく
           this._loadRawArrayBuffer(ch).catch(() => {});
         }
@@ -658,6 +693,7 @@
         if (!this.currentChapter) return;
         const ch = this.currentChapter;
         const seq = this.chapterSeq;
+        const hasGesture = this._hasUserActivation();
         this.wantPlaying = true;
         this.cb.onPlayStateChange?.(true);
 
@@ -670,28 +706,40 @@
           return;
         }
 
+        // 重要: ユーザークリック等の User Activation がある場合は await より前（同期処理中）に
+        // 新規 AudioContext を生成・resume してブラウザの自動再生ロックを確実に解除する。
+        // 一方、章終了後の自動連続再生時（hasGesture === false）は既存のアンロック済み AudioContext を再利用する。
+        let ctx = this.audioCtx;
+        if (!ctx || ctx.state === "closed" || (hasGesture && this.needsFreshCtxOnGesture)) {
+          this._closeAudioContext();
+          ctx = new this.AudioCtxClass({ latencyHint: "playback" });
+          this.audioCtx = ctx;
+          this.needsFreshCtxOnGesture = false;
+          if (ctx.state === "suspended") {
+            ctx.resume().catch(() => {});
+          }
+        } else if (ctx.state === "suspended" || ctx.state === "interrupted") {
+          ctx.resume().catch(() => {});
+        }
+
         try {
           const rawBuf = await this._loadRawArrayBuffer(ch);
-          if (seq !== this.chapterSeq || !this.wantPlaying) return;
+          if (seq !== this.chapterSeq || !this.wantPlaying || this.audioCtx !== ctx) return;
 
-          // 一時停止からの再開を含め、毎回クリーンな新規 AudioContext を生成して CoreAudio に同期
-          this._closeAudioContext();
-          const ctx = new this.AudioCtxClass({ latencyHint: "playback" });
-          this.audioCtx = ctx;
+          const running = await this._resumeContextWithTimeout(ctx, 900);
+          if (seq !== this.chapterSeq || !this.wantPlaying || this.audioCtx !== ctx) return;
 
-          if (ctx.state === "suspended") {
-            await ctx.resume();
-          }
-          if (seq !== this.chapterSeq || !this.wantPlaying || this.audioCtx !== ctx) {
-            this._safeCloseCtx(ctx);
+          if (!running) {
+            // 自動再生ポリシー等で AudioContext が起動できなかった場合はボタン表示を停止状態へ戻す
+            this.wantPlaying = false;
+            this.isPlaying = false;
+            this.cb.onPlayStateChange?.(false);
+            console.warn("[AudiobookEngine] AudioContext が suspended のため再生待機に戻しました");
             return;
           }
 
           const pcmEntry = await this._ensureDecodedPcm(ch, rawBuf, ctx);
-          if (seq !== this.chapterSeq || !this.wantPlaying || this.audioCtx !== ctx) {
-            this._safeCloseCtx(ctx);
-            return;
-          }
+          if (seq !== this.chapterSeq || !this.wantPlaying || this.audioCtx !== ctx) return;
 
           this.usingFallbackHtmlAudio = false;
           this.durationSec = pcmEntry.durationSec;
@@ -716,10 +764,15 @@
         this.wantPlaying = false;
         this.currentMediaSec = latestPos;
         if (this.usingFallbackHtmlAudio) {
-          // フォールバック時も壊れたパイプラインを持ち越さないよう停止時に要素ごと破棄
           this._teardownFallbackAudio();
         } else {
-          this._teardownActivePlayback();
+          // AudioContext 自体は閉じずに suspend してアンロック権限を保持しつつ、
+          // 次回画面クリック再生時（User Activation あり）には新規 AudioContext へクリーン再構築するフラグを立てる
+          this._teardownActivePlayback({ closeContext: false });
+          this.needsFreshCtxOnGesture = true;
+          if (this.audioCtx && this.audioCtx.state === "running") {
+            try { this.audioCtx.suspend().catch(() => {}); } catch (e) {}
+          }
         }
         this.cb.onPlayStateChange?.(false);
         this.cb.onTimeUpdate?.(this.currentMediaSec, this.duration);
@@ -769,6 +822,7 @@
 
       async hardReset({ autoResume = null, forceRedecode = false, reason = "" } = {}) {
         const shouldResume = autoResume !== null ? Boolean(autoResume) : this.wantPlaying;
+        const hasGesture = this._hasUserActivation();
         const pos = this.currentTime;
         this.currentMediaSec = pos;
 
@@ -776,8 +830,35 @@
           this.decodedCache = null;
         }
 
-        this._teardownActivePlayback();
-        this._teardownFallbackAudio();
+        if (hasGesture || !shouldResume || !this.AudioCtxClass) {
+          // ユーザークリック（🔄ボタン等）時は AudioContext ごと完全破棄して新規生成させる
+          this._teardownActivePlayback({ closeContext: true });
+          this._teardownFallbackAudio();
+        } else {
+          // バックグラウンド自動修復時（User Activation なし）は、まず新規 AudioContext が running になるか試す。
+          // ブラウザが自動再生ポリシーでブロックした場合は既存のアンロック済み AudioContext を suspend/resume で再同期する。
+          this._teardownActivePlayback({ closeContext: false });
+          this._teardownFallbackAudio();
+          let probeCtx = null;
+          try {
+            probeCtx = new this.AudioCtxClass({ latencyHint: "playback" });
+            const ok = await this._resumeContextWithTimeout(probeCtx, 350);
+            if (ok) {
+              this._closeAudioContext();
+              this.audioCtx = probeCtx;
+              probeCtx = null;
+            } else {
+              this._safeCloseCtx(probeCtx);
+              probeCtx = null;
+              if (this.audioCtx && this.audioCtx.state === "running") {
+                try { await this.audioCtx.suspend(); } catch (e) {}
+                await this._resumeContextWithTimeout(this.audioCtx, 400);
+              }
+            }
+          } catch (e) {
+            if (probeCtx) this._safeCloseCtx(probeCtx);
+          }
+        }
 
         if (reason) {
           this.cb.onDiag?.(`${reason} — 音声パイプラインを再初期化しました`);
@@ -880,7 +961,8 @@
         this.wantPlaying = false;
         this.isPlaying = false;
         this.currentMediaSec = this.durationSec;
-        this._teardownActivePlayback();
+        // 次章への自動遷移でそのまま使えるよう AudioContext は running のまま保持する
+        this._teardownActivePlayback({ closeContext: false });
         this.cb.onTimeUpdate?.(this.durationSec, this.durationSec);
         this.cb.onPlayStateChange?.(false);
         this.cb.onEnded?.();
@@ -999,11 +1081,13 @@
         this._safeCloseCtx(ctx);
       }
 
-      _teardownActivePlayback() {
+      _teardownActivePlayback({ closeContext = false } = {}) {
         clearTimeout(this.preloadTimer);
         this._stopUiLoop();
         this._stopScheduledNodes();
-        this._closeAudioContext();
+        if (closeContext) {
+          this._closeAudioContext();
+        }
       }
 
       async _ensureDecodedPcm(ch, rawArrayBuffer, ctx) {
@@ -1171,14 +1255,20 @@
       }
 
       async _playViaFallbackHtmlAudio(ch, seq, offsetSec) {
-        this._teardownActivePlayback();
-        this._teardownFallbackAudio();
+        this._teardownActivePlayback({ closeContext: false });
+        const reuseEl = !this._hasUserActivation() && this.fallbackAudioEl;
+        let el = this.fallbackAudioEl;
+        if (!reuseEl) {
+          this._teardownFallbackAudio();
+          el = document.createElement("audio");
+          el.preload = "auto";
+          document.getElementById("fallbackAudioContainer").appendChild(el);
+          this.fallbackAudioEl = el;
+        } else if (this.fallbackBlobUrl) {
+          URL.revokeObjectURL(this.fallbackBlobUrl);
+          this.fallbackBlobUrl = null;
+        }
         this.usingFallbackHtmlAudio = true;
-
-        const el = document.createElement("audio");
-        el.preload = "auto";
-        document.getElementById("fallbackAudioContainer").appendChild(el);
-        this.fallbackAudioEl = el;
 
         let srcUrl = ch.audio_file;
         try {
@@ -1456,6 +1546,16 @@
         const resolvedTitle = bookManifest.title || "Audiobook";
         document.title = resolvedTitle;
         document.getElementById("bookTitleDisplay").textContent = resolvedTitle;
+        const portalLinkEl = document.getElementById("portalLink");
+        const portalLabelEl = document.getElementById("portalLinkLabel");
+        if (portalLinkEl && bookManifest.portal_url) {
+          portalLinkEl.href = bookManifest.portal_url;
+          if (portalLabelEl) {
+            portalLabelEl.textContent = bookManifest.portal_label || "本棚";
+          }
+          portalLinkEl.classList.remove("hidden");
+          portalLinkEl.classList.add("flex");
+        }
         const allChapters = bookManifest.chapters || [];
         coverChapter = allChapters.find((ch) => ch.id === "00_cover") || null;
         episodesList = groupEpisodes(allChapters.filter((ch) => ch.id !== "00_cover"));
